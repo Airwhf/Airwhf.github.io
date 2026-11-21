@@ -1,0 +1,154 @@
+{
+  "workflows": [
+    "isolated fixture starts with 15 papers",
+    "writes require a session token",
+    "cross-origin writes rejected",
+    "untrusted host rejected",
+    "unsaved draft can be retained",
+    "unsaved draft can be discarded",
+    "author reorder preserves corresponding flag",
+    "form submits multipart paper and PDF",
+    "PDF uploaded intact to isolated repository",
+    "corresponding author, team and selection stored",
+    "news created and locked for subsequent synchronization",
+    "publication news contains topic and team labels",
+    "saved publication searchable in generated website",
+    "edit preserves PDF and updates labels",
+    "news tags synchronize with changed paper classification",
+    "stale browser save returns conflict",
+    "duplicate error preserves user input",
+    "real repository still contains 15 original papers"
+  ],
+  "layouts": [
+    {
+      "route": "/admin/",
+      "width": 1283,
+      "overflow": false
+    },
+    {
+      "route": "/join/",
+      "width": 1283,
+      "overflow": false
+    },
+    {
+      "route": "/en/join/",
+      "width": 1283,
+      "overflow": false
+    },
+    {
+      "route": "/news/",
+      "width": 1283,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1283,
+      "overflow": false
+    },
+    {
+      "route": "/admin/",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/join/",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/en/join/",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/news/",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/admin/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/join/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/en/join/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/news/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/admin/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/join/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/en/join/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/news/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/admin/",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/join/",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/en/join/",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/news/",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "overflow": false
+    }
+  ],
+  "publicChecks": [
+    "/en/news/",
+    "/en/"
+  ],
+  "errors": []
+}

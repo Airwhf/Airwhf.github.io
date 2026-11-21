@@ -1,0 +1,52 @@
+---
+- id: zhang-yang
+  name: 张洋
+  name_en: Yang Zhang
+  image: /assets/group/images/zhang-yang.png
+  role: 副教授
+  role_en: Associate Professor
+  title: 副教授
+  title_en: Associate Professor
+  email: zhangyang@cuit.edu.cn
+  homepage: https://hjgcx.cuit.edu.cn/info/1192/4554.htm
+  bio:
+    zh: 成都信息工程大学资源环境学院副教授、硕士研究生导师，主要从事气溶胶卫星遥感反演与大气环境数值模拟研究。
+    en: Associate Professor and master’s supervisor at CUIT. His research focuses
+      on satellite retrievals of aerosol properties and atmospheric environmental
+      modeling.
+  interests:
+    zh:
+    - 大气遥感
+    - 气溶胶反演
+    - 大气环境数值模拟
+    en:
+    - Atmospheric remote sensing
+    - Aerosol retrieval
+    - Atmospheric modeling
+  source: https://hjgcx.cuit.edu.cn/info/1192/4554.htm
+- id: wang-haofan
+  name: 王浩帆
+  name_en: Haofan Wang
+  image: /assets/group/images/wang-haofan.png
+  role: 特聘副教授
+  role_en: Specially Appointed Associate Professor
+  title: 特聘副教授
+  title_en: Specially Appointed Associate Professor
+  email: wanghaofan@cuit.edu.cn
+  github: https://github.com/Airwhf
+  scholar: https://scholar.google.com/citations?user=99ajl_kAAAAJ
+  bio:
+    zh: 成都信息工程大学资源环境学院特聘副教授，研究兴趣包括区域空气质量模拟、城市冠层与陆气相互作用，以及排放清单处理和模式工具开发。
+    en: Specially Appointed Associate Professor at CUIT. His research interests include regional air quality modeling,
+      urban canopy and land–atmosphere interactions, emission inventories, and modeling
+      tools.
+  interests:
+    zh:
+    - 区域空气质量
+    - 城市与陆气相互作用
+    - 排放清单与模式工具
+    en:
+    - Regional air quality
+    - Urban and land–atmosphere interactions
+    - Emission inventories and modeling tools
+  source: User-confirmed name and title; repository profile and publications.

@@ -1,0 +1,13 @@
+# 仅关联 team_paper: true 的论文；date 使用 online 日期。
+# 可选：替换内容后插入 _data/news.yml 的最前面；不用再加 YAML 的 ---。
+- id: your-paper-news-2026
+  date: '2026-11-21'
+  paper_id: 2026-your-paper-slug
+  title: 'REPLACE_WITH_ORIGINAL_TITLE'
+  journal: 'REPLACE_WITH_JOURNAL_NAME'
+  href: 'https://doi.org/REPLACE_WITH_DOI'
+  published: true # false 时隐藏，保留记录
+  featured: true # 是否参与首页最新三条
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication

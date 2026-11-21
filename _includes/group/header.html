@@ -1,0 +1,21 @@
+<header class="site-header">
+  <a class="brand" href="{{ prefix | append: '/' | relative_url }}">
+    <img class="brand-logo" src="{{ g.logo | relative_url }}" alt="成都信息工程大学校徽" width="60" height="60">
+    <div class="brand-copy">
+      <strong>{{ g.university }}</strong>
+      <span class="brand-name">{{ g.name }}</span>
+      <small class="brand-english" lang="en">{{ g.english_label }} ({{ g.acronym }})</small>
+    </div>
+  </a>
+  <div class="site-mobile-actions">
+    <details class="site-menu-disclosure">
+      <summary aria-label="{% if lang == 'zh' %}导航菜单{% else %}Navigation menu{% endif %}"><span></span><span></span><span></span></summary>
+      <nav class="site-mobile-nav" aria-label="{% if lang == 'zh' %}移动端导航{% else %}Mobile navigation{% endif %}">
+        {% for item in ui.navigation %}{% unless item.hidden %}<a data-nav-route="{{ item.id }}" href="{{ prefix | append: '/' | relative_url }}{% unless item.id == 'home' %}{{ item.id }}/{% endunless %}">{{ item.label }}</a>{% endunless %}{% endfor %}
+      </nav>
+    </details>
+  </div>
+  <nav class="site-nav" aria-label="{% if lang == 'zh' %}主导航{% else %}Main navigation{% endif %}">
+    {% for item in ui.navigation %}{% unless item.hidden %}<a data-nav-route="{{ item.id }}" href="{{ prefix | append: '/' | relative_url }}{% unless item.id == 'home' %}{{ item.id }}/{% endunless %}">{{ item.label }}</a>{% endunless %}{% endfor %}
+  </nav>
+</header>

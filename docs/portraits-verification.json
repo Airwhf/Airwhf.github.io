@@ -1,0 +1,162 @@
+{
+  "layouts": [
+    {
+      "path": "/",
+      "width": 1283,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/",
+      "width": 320,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/team/",
+      "width": 1283,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/team/",
+      "width": 390,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 1283,
+      "portraits": [
+        "zhang-yang"
+      ]
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 390,
+      "portraits": [
+        "zhang-yang"
+      ]
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 1283,
+      "portraits": [
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 390,
+      "portraits": [
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/en/",
+      "width": 1283,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/en/",
+      "width": 768,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/en/",
+      "width": 390,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/en/",
+      "width": 320,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/en/team/",
+      "width": 1283,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/en/team/",
+      "width": 390,
+      "portraits": [
+        "zhang-yang",
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 1283,
+      "portraits": [
+        "zhang-yang"
+      ]
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 390,
+      "portraits": [
+        "zhang-yang"
+      ]
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 1283,
+      "portraits": [
+        "wang-haofan"
+      ]
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 390,
+      "portraits": [
+        "wang-haofan"
+      ]
+    }
+  ],
+  "checks": [
+    "Correct user-supplied portrait on each home, team and personal page.",
+    "Research cards contain an image, linked heading and three topics, with no paragraphs or disclosure buttons.",
+    "Direction links and the image carousel continue to work."
+  ],
+  "errors": []
+}

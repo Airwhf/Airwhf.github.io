@@ -1,0 +1,14 @@
+{% assign person = include.person %}
+<article class="faculty-profile">
+  <header class="faculty-identity">
+    {% include group/avatar.html person=person class='faculty-portrait' %}
+    <div><h2>{% if lang == 'zh' %}{{ person.name }}{% else %}{{ person.name_en }}{% endif %}</h2>{% if lang == 'zh' %}<p class="faculty-name-en" lang="en">{{ person.name_en }}</p>{% endif %}<p class="faculty-role">{% if lang == 'zh' %}{{ person.role }}{% else %}{{ person.role_en }}{% endif %}</p><a class="faculty-email" href="mailto:{{ person.email }}">{{ person.email }}</a></div>
+  </header>
+  <div class="faculty-research"><h3>{% if lang == 'zh' %}研究兴趣{% else %}Research interests{% endif %}</h3><ul>{% for interest in person.interests[lang] %}<li>{{ interest }}</li>{% endfor %}</ul></div>
+  <nav class="faculty-links" aria-label="{% if lang == 'zh' %}{{ person.name }}的相关链接{% else %}Links for {{ person.name_en }}{% endif %}">
+    {% unless page.member_id %}<a class="text-link" href="{{ prefix | append: '/team/' | append: person.id | append: '/' | relative_url }}">{{ ui.profile }}</a>{% endunless %}
+    {% if person.homepage %}<a class="text-link" href="{{ person.homepage }}" target="_blank" rel="noopener noreferrer">{% if lang == 'zh' %}学院教师主页{% else %}Faculty profile{% endif %}</a>{% endif %}
+    {% if person.scholar %}<a class="text-link" href="{{ person.scholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>{% endif %}
+    {% if person.github %}<a class="text-link" href="{{ person.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>{% endif %}
+  </nav>
+</article>

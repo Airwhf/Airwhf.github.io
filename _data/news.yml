@@ -1,0 +1,128 @@
+---
+- id: 2025-underappreciated-contributions-of-biogenic-volatile-organic-comp-bfdfbf-publication
+  paper_id: 2025-underappreciated-contributions-of-biogenic-volatile-organic-comp-bfdfbf
+  date: '2025-05-26'
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  title: Underappreciated contributions of biogenic volatile organic compounds from
+    urban green spaces to ozone pollution
+  journal: Atmospheric Chemistry and Physics
+  href: https://doi.org/10.5194/acp-25-5233-2025
+  article_language: en
+- id: aceic-2024
+  date: '2024-10-16'
+  paper_id: 2024-pub-lst-acp
+  title: 'ACEIC: a comprehensive anthropogenic chlorine emission inventory for China'
+  journal: Atmospheric Chemistry and Physics
+  href: https://acp.copernicus.org/articles/24/11521/2024/
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+- id: ozone-source-2024
+  date: '2024-06-25'
+  paper_id: 2024-pub-xian-uc
+  title: Source apportionment and formation of warm season ozone pollution in Chengdu
+    based on CMAQ-ISAM
+  journal: Urban Climate
+  href: https://doi.org/10.1016/j.uclim.2024.102017
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  article_language: en
+- id: meiat-2024
+  date: '2024-05-22'
+  paper_id: 2024-pub-MEIAT-CMAQ
+  title: 'MEIAT-CMAQ: A modular emission inventory allocation tool for Community Multiscale
+    Air Quality Model'
+  journal: Atmospheric Environment
+  href: https://doi.org/10.1016/j.atmosenv.2024.120604
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  article_language: en
+- id: 2022-dpc-dbd78b-publication
+  paper_id: 2022-dpc-dbd78b
+  date: '2022-10-04'
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  title: 基于高分五号DPC数据的细模态气溶胶光学厚度反演
+  journal: 遥感技术与应用
+  href: https://doi.org/10.11873/j.issn.1004-0323.2022.2.0451
+  article_language: zh
+- id: 2021-paper-9bcc16-publication
+  paper_id: 2021-paper-9bcc16
+  date: '2021-12-14'
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  title: 基于城市冠层模式的成都市静稳天气气象场模拟研究
+  journal: 环境科学学报
+  href: https://html.rhhz.net/hjkxxb/html/20201214002.htm
+  article_language: zh
+- id: 2019-paper-7b30e1-publication
+  paper_id: 2019-paper-7b30e1
+  date: '2019-01-01'
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  title: 宜宾地区气溶胶垂直结构地基空基联合监测分析
+  journal: 中国环境监测
+  href: https://doi.org/10.19316/j.issn.1002-6002.2019.02.20
+  article_language: zh
+- id: 2018-retrieval-of-the-fine-mode-aerosol-optical-depth-over-east-china-355fe2-publication
+  paper_id: 2018-retrieval-of-the-fine-mode-aerosol-optical-depth-over-east-china-355fe2
+  date: '2018-11-20'
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  title: Retrieval of the Fine-Mode Aerosol Optical Depth over East China Using a
+    Grouped Residual Error Sorting (GRES) Method from Multi-Angle and Polarized Satellite
+    Data
+  journal: Remote Sensing
+  href: https://doi.org/10.3390/rs10111838
+  article_language: en
+- id: 2017-retrieval-of-aerosol-optical-depth-using-the-empirical-orthogona-346a41-publication
+  paper_id: 2017-retrieval-of-aerosol-optical-depth-using-the-empirical-orthogona-346a41
+  date: '2017-06-09'
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  title: Retrieval of Aerosol Optical Depth Using the Empirical Orthogonal Functions
+    (EOFs) Based on PARASOL Multi-Angle Intensity Data
+  journal: Remote Sensing
+  href: https://doi.org/10.3390/rs9060578
+  article_language: en
+- id: 2017-paper-deb8de-publication
+  paper_id: 2017-paper-deb8de
+  date: '2017-01-01'
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  title: 川南城市群大气灰霾时空分布特征及成因分析
+  journal: 中国环境科学
+  href: http://zghj.yueqikan.com/paper/75014.html
+  article_language: zh
+- id: 2016-retrieval-of-aerosol-fine-mode-fraction-from-intensity-and-polar-0c28e0-publication
+  paper_id: 2016-retrieval-of-aerosol-fine-mode-fraction-from-intensity-and-polar-0c28e0
+  date: '2016-05-16'
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  title: Retrieval of Aerosol Fine-Mode Fraction from Intensity and Polarization Measurements
+    by PARASOL over East Asia
+  journal: Remote Sensing
+  href: https://doi.org/10.3390/rs8050417
+  article_language: en

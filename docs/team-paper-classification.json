@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-21",
+  "criterion": "Haofan Wang or Yang Zhang is first author or corresponding author, as confirmed by the user.",
+  "author_source": "Existing _publications records; trailing # indicates corresponding authors.",
+  "team_count": 6,
+  "papers": [
+    {
+      "id": "2021-pub-example-3",
+      "team_paper": true,
+      "title": "Impact of different urban canopy models on air quality simulation in Chengdu, southwestern China",
+      "first_author": "Haofan Wang",
+      "corresponding_authors": [
+        "Yang Zhang"
+      ]
+    },
+    {
+      "id": "2021-zhang-aerosol-fmf",
+      "team_paper": true,
+      "title": "Retrieval of aerosol fine-mode fraction over China from satellite multiangle polarized observations: validation and comparison",
+      "first_author": "Yang Zhang",
+      "corresponding_authors": [
+        "Zhengqiang Li"
+      ]
+    },
+    {
+      "id": "2022-pub-urbanization-FEE",
+      "team_paper": true,
+      "title": "Impact of Urbanization on Meteorology and Air Quality in Chengdu, a Basin City of Southwestern China",
+      "first_author": "Haofan Wang",
+      "corresponding_authors": [
+        "Yang Zhang"
+      ]
+    },
+    {
+      "id": "2023-pub-guowen-acp",
+      "team_paper": false,
+      "title": "Nighttime ozone in the lower boundary layer: insights from 3-year tower-based measurements in South China and regional air quality modeling",
+      "first_author": "Guowen He",
+      "corresponding_authors": [
+        "Xiao Lu"
+      ]
+    },
+    {
+      "id": "2023-pub-lnx-jes",
+      "team_paper": false,
+      "title": "Rising frequency of ozone-favorable synoptic weather patterns contributes to 2015–2022 ozone increase in Guangzhou",
+      "first_author": "Nanxi Liu",
+      "corresponding_authors": [
+        "Xiao Lu",
+        "Shaojia Fan"
+      ]
+    },
+    {
+      "id": "2023-pub-lyq-fee",
+      "team_paper": false,
+      "title": "Exploring the effects of land use and land cover changes on meteorology and air quality over Sichuan Basin, southwestern China",
+      "first_author": "Yaqiong Lu",
+      "corresponding_authors": []
+    },
+    {
+      "id": "2023-pub-qjx-ar",
+      "team_paper": false,
+      "title": "Impacts of land use and land cover changes on local meteorology and PM2.5 concentrations in Changchun, Northeast China",
+      "first_author": "Jiaxin Qiu",
+      "corresponding_authors": []
+    },
+    {
+      "id": "2023-pub-sa-ste",
+      "team_paper": false,
+      "title": "Modeling regional nitrogen cycle in the atmosphere: Present situation and its response to the future emissions control strategy",
+      "first_author": "Ao Shen",
+      "corresponding_authors": [
+        "Yiming Liu",
+        "Qi Fan"
+      ]
+    },
+    {
+      "id": "2023-pub-wk-gmd",
+      "team_paper": false,
+      "title": "ISAT v2.0: an integrated tool for nested-domain configurations and model-ready emission inventories for WRF-AQM",
+      "first_author": "Kun Wang",
+      "corresponding_authors": []
+    },
+    {
+      "id": "2023-pub-yuqi-ste",
+      "team_paper": false,
+      "title": "Assessment of tropospheric ozone simulations in a regional chemical transport model using GEOS-Chem outputs as chemical boundary conditions",
+      "first_author": "Yuqi Zhu",
+      "corresponding_authors": [
+        "Yiming Liu",
+        "Qi Fan"
+      ]
+    },
+    {
+      "id": "2024-pub-MEIAT-CMAQ",
+      "team_paper": true,
+      "title": "MEIAT-CMAQ: A modular emission inventory allocation tool for Community Multiscale Air Quality Model",
+      "first_author": "Haofan Wang",
+      "corresponding_authors": [
+        "Yiming Liu"
+      ]
+    },
+    {
+      "id": "2024-pub-Xian-ste",
+      "team_paper": true,
+      "title": "Characterization of winter PM<sub>2.5</sub> source contributions and impacts of meteorological conditions and anthropogenic emission changes in the Sichuan Basin, 2002–2020",
+      "first_author": "Yaohan Xian",
+      "corresponding_authors": [
+        "Yang Zhang"
+      ]
+    },
+    {
+      "id": "2024-pub-jin-acp",
+      "team_paper": false,
+      "title": "Measurement report: Assessing the impacts of emission uncertainty on aerosol optical properties and radiative forcing from biomass burning in peninsular Southeast Asia",
+      "first_author": "Yinbao Jin",
+      "corresponding_authors": [
+        "Yiming Liu",
+        "Qi Fan"
+      ]
+    },
+    {
+      "id": "2024-pub-lst-acp",
+      "team_paper": false,
+      "title": "ACEIC: a comprehensive anthropogenic chlorine emission inventory for China",
+      "first_author": "Siting Li",
+      "corresponding_authors": [
+        "Yiming Liu",
+        "Qi Fan"
+      ]
+    },
+    {
+      "id": "2024-pub-xian-uc",
+      "team_paper": true,
+      "title": "Source apportionment and formation of warm season ozone pollution in Chengdu based on CMAQ-ISAM",
+      "first_author": "Yaohan Xian",
+      "corresponding_authors": [
+        "Yang Zhang"
+      ]
+    }
+  ]
+}

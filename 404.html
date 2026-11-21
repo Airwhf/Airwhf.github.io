@@ -1,7 +1,8 @@
 ---
-layout: prompt
-title: 404 - Page Not Found
+layout: group
+title: 页面未找到
+locale: zh
+reference_route: home
+permalink: /404.html
 ---
-<h1 class="mt-5">404</h1>
-<p class="lead">The requested page could not be found.</p>
-<p><a href="/">Go home</a></p>
+{% include group/context.html %}<section class="section"><div class="section-inner"><h1>404 · 页面未找到</h1><p>页面可能已移动，请从首页或导航继续浏览。</p><a class="button-link" href="{{ '/' | relative_url }}">返回首页</a></div></section>

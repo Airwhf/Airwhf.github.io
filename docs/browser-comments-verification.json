@@ -1,0 +1,504 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/research/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/outputs/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/team/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/news/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/join/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/resources/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/research/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/team/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/news/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/join/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/resources/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/research/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/outputs/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/team/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/news/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/join/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/resources/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/en/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/en/research/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/en/team/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/en/news/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/en/join/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/en/resources/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 1218,
+      "status": 200
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/research/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/outputs/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/team/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/news/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/join/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/resources/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/research/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/team/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/news/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/join/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/resources/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/research/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/outputs/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/team/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/news/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/join/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/resources/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/research/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/team/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/news/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/join/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/resources/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/research/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/outputs/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/team/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/news/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/join/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/resources/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/research/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/team/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/news/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/join/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/resources/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 320,
+      "status": 200
+    }
+  ],
+  "checks": [
+    "new group name, English full name, ARSCM and CUIT logo",
+    "compact hero, one-line title and intro, early adjacent news and team",
+    "four revised directions, source attribution, ecology content relocation",
+    "image-free dated publication news",
+    "original English publication titles on home",
+    "research card toggle and Escape",
+    "figure carousel and focus isolation",
+    "new ecology route, related papers and keyboard tabs",
+    "all original publication titles and pagination",
+    "name search, empty state, ecology filter and original detailed titles",
+    "statistics, projects and retained modeling tools",
+    "topic exploration routes",
+    "news filters with dynamic year and localized All",
+    "retained PDFs and software resource",
+    "320px menu, no overflow and Escape focus"
+  ],
+  "errors": [],
+  "failedResponses": [],
+  "layout": {
+    "heroHeight": 340,
+    "titleLines": 0.99968378524413,
+    "introLines": 0.9997957516339869,
+    "newsTop": 486.46875,
+    "teamTop": 486.46875,
+    "researchTop": 913.734375
+  },
+  "date": "2026-11-21",
+  "link_checks": [
+    {
+      "baseurl": "",
+      "local_paths_checked": 52,
+      "broken_links": 0
+    },
+    {
+      "baseurl": "/group",
+      "local_paths_checked": 52,
+      "broken_links": 0
+    }
+  ],
+  "screenshots": [
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/arscm-home.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/arscm-mobile.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/arscm-team.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/arscm-outputs.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/arscm-research.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/arscm-news.png"
+  ],
+  "preview": "http://127.0.0.1:4000/?review=20261121",
+  "publication_state": "Local changes only; existing Jekyll preview retained; no commit, push or deployment."
+}

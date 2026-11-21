@@ -1,0 +1,5 @@
+{% assign paper_meta = site.data.publication_meta[include.paper.slug] %}
+{% include group/paper-areas.html meta=paper_meta %}
+{% for area_id in paper_area_ids %}{% assign paper_area = site.data.research | where: 'id', area_id | first %}
+{% if paper_area %}<a class="publication-topic" data-area="{{ paper_area.id }}" href="{{ prefix | append: '/outputs/' | relative_url }}?view=all&amp;area={{ paper_area.id }}" aria-label="{% if lang == 'zh' %}查看{{ paper_area.label.zh }}论文{% else %}View papers: {{ paper_area.label.en }}{% endif %}">{{ paper_area.label[lang] }}</a>{% endif %}
+{% endfor %}

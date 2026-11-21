@@ -1,0 +1,164 @@
+{
+  "source": "https://github.com/anthropics/skills",
+  "ref": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "installed_on": "2026-11-20",
+  "scope": "repository",
+  "installer": "Codex skill-installer/scripts/install-skill-from-github.py",
+  "skill_count": 19,
+  "upstream_files_modified": false,
+  "verification": "All installed skill files match GitHub Git tree blob SHA-1 values at the pinned commit.",
+  "skills": [
+    {
+      "name": "academy-guide",
+      "path": ".agents/skills/academy-guide",
+      "upstream_path": "skills/academy-guide",
+      "file_count": 2,
+      "bytes": 19100,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "algorithmic-art",
+      "path": ".agents/skills/algorithmic-art",
+      "upstream_path": "skills/algorithmic-art",
+      "file_count": 4,
+      "bytes": 59784,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "brand-guidelines",
+      "path": ".agents/skills/brand-guidelines",
+      "upstream_path": "skills/brand-guidelines",
+      "file_count": 2,
+      "bytes": 13580,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "canvas-design",
+      "path": ".agents/skills/canvas-design",
+      "upstream_path": "skills/canvas-design",
+      "file_count": 83,
+      "bytes": 5554003,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "claude-api",
+      "path": ".agents/skills/claude-api",
+      "upstream_path": "skills/claude-api",
+      "file_count": 96,
+      "bytes": 2079868,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "discernment-nudge",
+      "path": ".agents/skills/discernment-nudge",
+      "upstream_path": "skills/discernment-nudge",
+      "file_count": 2,
+      "bytes": 21937,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "doc-coauthoring",
+      "path": ".agents/skills/doc-coauthoring",
+      "upstream_path": "skills/doc-coauthoring",
+      "file_count": 1,
+      "bytes": 15815,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "docx",
+      "path": ".agents/skills/docx",
+      "upstream_path": "skills/docx",
+      "file_count": 61,
+      "bytes": 1166158,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "frontend-design",
+      "path": ".agents/skills/frontend-design",
+      "upstream_path": "skills/frontend-design",
+      "file_count": 2,
+      "bytes": 19564,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "internal-comms",
+      "path": ".agents/skills/internal-comms",
+      "upstream_path": "skills/internal-comms",
+      "file_count": 6,
+      "bytes": 22393,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "mcp-builder",
+      "path": ".agents/skills/mcp-builder",
+      "upstream_path": "skills/mcp-builder",
+      "file_count": 11,
+      "bytes": 159159,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "pdf",
+      "path": ".agents/skills/pdf",
+      "upstream_path": "skills/pdf",
+      "file_count": 12,
+      "bytes": 68603,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "pptx",
+      "path": ".agents/skills/pptx",
+      "upstream_path": "skills/pptx",
+      "file_count": 58,
+      "bytes": 1199661,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "skill-creator",
+      "path": ".agents/skills/skill-creator",
+      "upstream_path": "skills/skill-creator",
+      "file_count": 18,
+      "bytes": 224992,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "slack-gif-creator",
+      "path": ".agents/skills/slack-gif-creator",
+      "upstream_path": "skills/slack-gif-creator",
+      "file_count": 7,
+      "bytes": 43697,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "theme-factory",
+      "path": ".agents/skills/theme-factory",
+      "upstream_path": "skills/theme-factory",
+      "file_count": 13,
+      "bytes": 144094,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "web-artifacts-builder",
+      "path": ".agents/skills/web-artifacts-builder",
+      "upstream_path": "skills/web-artifacts-builder",
+      "file_count": 5,
+      "bytes": 45840,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "webapp-testing",
+      "path": ".agents/skills/webapp-testing",
+      "upstream_path": "skills/webapp-testing",
+      "file_count": 6,
+      "bytes": 22394,
+      "git_blob_sha1_verified": true
+    },
+    {
+      "name": "xlsx",
+      "path": ".agents/skills/xlsx",
+      "upstream_path": "skills/xlsx",
+      "file_count": 53,
+      "bytes": 1164621,
+      "git_blob_sha1_verified": true
+    }
+  ]
+}

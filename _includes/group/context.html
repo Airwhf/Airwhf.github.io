@@ -1,0 +1,22 @@
+{% assign lang = page.locale | default: 'zh' %}
+{% assign ui = site.data.ui[lang] %}{% assign g = site.data.group %}
+{% assign research_description = g.research_intro[lang] %}
+{% assign prefix = '' %}{% if lang == 'en' %}{% assign prefix = '/en' %}{% endif %}
+{% assign group_name = g.name %}{% assign university = g.university %}{% assign school = g.school %}
+{% if lang == 'en' %}{% assign group_name = g.english_name %}{% assign university = g.university_en %}{% assign school = g.school_en %}{% endif %}
+{% assign all_papers = site.publications | sort: 'date' | reverse %}
+{% assign papers = '' | split: ',' %}
+{% for candidate in all_papers %}{% if site.data.publication_meta[candidate.slug].team_paper == true %}{% assign papers = papers | push: candidate %}{% endif %}{% endfor %}
+{% assign featured_papers = papers | where: 'selected', true %}
+{% assign news_items = '' | split: ',' %}{% assign home_news = '' | split: ',' %}
+{% assign sorted_news = site.data.news | sort: 'date' | reverse %}
+{% for candidate in sorted_news %}
+  {% assign show_news = true %}
+  {% if candidate.published == false %}{% assign show_news = false %}{% endif %}
+  {% if candidate.paper_id or candidate.journal %}
+    {% assign linked_paper = nil %}{% if candidate.paper_id and candidate.paper_id != empty %}{% assign linked_paper = papers | where: 'slug', candidate.paper_id | first %}{% endif %}
+    {% unless linked_paper %}{% assign show_news = false %}{% endunless %}
+  {% endif %}
+  {% if show_news %}{% assign news_items = news_items | push: candidate %}{% unless candidate.featured == false %}{% assign home_news = home_news | push: candidate %}{% endunless %}{% endif %}
+{% endfor %}
+{% assign research_areas = site.data.research | where: 'homepage', true | sort: 'home_order' %}

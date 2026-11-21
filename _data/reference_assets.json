@@ -1,0 +1,521 @@
+{
+  "source": "https://acem-sysu.com/",
+  "captured": "2026-11-20",
+  "assets": {
+    "https://acem-sysu.com/_next/static/media/011e180705008d6f-s.woff2": {
+      "path": "/assets/reference/media/c696a13ce6c19706.woff2",
+      "bytes": 5476,
+      "sha256": "7b59d6bf7f8b8408ac28f27d01dca9a890abeae77045d343b1d8ccb089a92e54"
+    },
+    "https://acem-sysu.com/_next/static/media/26d4368bf94c0ec4-s.p.woff2": {
+      "path": "/assets/reference/media/e186ceeeed181451.woff2",
+      "bytes": 40240,
+      "sha256": "056e4e2459f57a0033c8c9c844ff19d6e42ac8602027803d4345823bcc939818"
+    },
+    "https://acem-sysu.com/_next/static/media/21350d82a1f187e9-s.woff2": {
+      "path": "/assets/reference/media/50536eec483e80e2.woff2",
+      "bytes": 18744,
+      "sha256": "aebf2ab4a4ce6810d73c1ac7be7cafb4e5ec4cee2d6db5fb3e09691747ec4bd6"
+    },
+    "https://acem-sysu.com/_next/static/media/2801417b65625cf5-s.woff2": {
+      "path": "/assets/reference/media/0252edb962c8ca97.woff2",
+      "bytes": 25868,
+      "sha256": "ae1d854fefa1167a79071f1afe01d4d51b60c5840c1be36dd74bd5fe7375b405"
+    },
+    "https://acem-sysu.com/_next/static/media/19cfc7226ec3afaa-s.woff2": {
+      "path": "/assets/reference/media/4770a9e56f5f45df.woff2",
+      "bytes": 19044,
+      "sha256": "46dd4cdca58c26ae87cc6927657bf83b2e8abfc39ffd0ab176e301a8d28d22bf"
+    },
+    "https://acem-sysu.com/_next/static/media/58f386aa6b1a2a92-s.woff2": {
+      "path": "/assets/reference/media/8a481cd0e3b4cd7f.woff2",
+      "bytes": 4348,
+      "sha256": "c6f09ee0e0a24b7c85ecb2a601eb99332f65b1f6b37c31e0bbe73fb307625eca"
+    },
+    "https://acem-sysu.com/_next/static/media/28793f5c5e3d822d-s.woff2": {
+      "path": "/assets/reference/media/42721850a0913028.woff2",
+      "bytes": 25408,
+      "sha256": "5bac72520e0a9a5669e08b15fa1e15be6f4da74aa0b2d4315a97c11e1465120a"
+    },
+    "https://acem-sysu.com/_next/static/media/7ba5fb2a8c88521c-s.woff2": {
+      "path": "/assets/reference/media/7bd47dcf709b4ce7.woff2",
+      "bytes": 4000,
+      "sha256": "0a8b854cc18641bd1b8222afa7ec82a75e59bc6501f777744ec87db1b6cd7a2c"
+    },
+    "https://acem-sysu.com/_next/static/media/7b19b489dc6743ba-s.woff2": {
+      "path": "/assets/reference/media/0d99566bcc64fb30.woff2",
+      "bytes": 19684,
+      "sha256": "c01b3de8c8058462caadd044a6b874a9f4d7098d7d71d6c70e6a278096b8640e"
+    },
+    "https://acem-sysu.com/_next/static/media/8e9860b6e62d6359-s.woff2": {
+      "path": "/assets/reference/media/7c55a75ec74565c2.woff2",
+      "bytes": 85272,
+      "sha256": "a28eb6d3ccb534ae0c94ca999371df024aab60b08c3c8a5720ee9e32fa0faaa2"
+    },
+    "https://acem-sysu.com/_next/static/media/92eeb95d069020cc-s.woff2": {
+      "path": "/assets/reference/media/63b207741a356d55.woff2",
+      "bytes": 8860,
+      "sha256": "f1050dc5317b43434c0aeda599d4624c774ffc162e87a8cf204b949b6a85816d"
+    },
+    "https://acem-sysu.com/_next/static/media/98e207f02528a563-s.p.woff2": {
+      "path": "/assets/reference/media/c4de8e9c0875d508.woff2",
+      "bytes": 10060,
+      "sha256": "a76f53ca6612e7b3828eec2311098675b7f9849ae4169a8bcef6302aec02a6c0"
+    },
+    "https://acem-sysu.com/_next/static/media/99dcf268bda04fe5-s.woff2": {
+      "path": "/assets/reference/media/beb8eb96496a2622.woff2",
+      "bytes": 8848,
+      "sha256": "77f03e26f981c582bdba3a7abed4baa2d3149211c01366bb3ab3ba7622ec4ae5"
+    },
+    "https://acem-sysu.com/_next/static/media/b3bf17a9041d9433-s.woff2": {
+      "path": "/assets/reference/media/e6d19f8f3d82eda3.woff2",
+      "bytes": 9612,
+      "sha256": "526a4dd36c3af41f73a623e852302d8947d7fd4c00ee3026d82ef1f24a412fcd"
+    },
+    "https://acem-sysu.com/_next/static/media/c5fe6dc8356a8c31-s.woff2": {
+      "path": "/assets/reference/media/627b78d96737958c.woff2",
+      "bytes": 11272,
+      "sha256": "a2e2c783ca6f9c20486e81e72a279203e86730bbf8f01ff6a5ee9dbd09e1c271"
+    },
+    "https://acem-sysu.com/_next/static/media/d29838c109ef09b4-s.woff2": {
+      "path": "/assets/reference/media/a928a34c4d8e3fbb.woff2",
+      "bytes": 5500,
+      "sha256": "d524dc8ff6dbf7ed69772f3b2ff4affaf5a89b5762b270e36c3f21da0d4e39f5"
+    },
+    "https://acem-sysu.com/_next/static/media/ba9851c3c22cd980-s.woff2": {
+      "path": "/assets/reference/media/b927ac72357a05f7.woff2",
+      "bytes": 25844,
+      "sha256": "fccca918fea40089dacadc7045861314d1a6bc91f1f323cc1eeb22ebcdb321b5"
+    },
+    "https://acem-sysu.com/_next/static/media/c9c3823090ec8b55-s.woff2": {
+      "path": "/assets/reference/media/b7774a20f34a40ce.woff2",
+      "bytes": 16296,
+      "sha256": "a29d4e6345cdb7e2b6daabf4961a6dcafcbc7ed1eac26186ca4a004cd32d64d8"
+    },
+    "https://acem-sysu.com/_next/static/media/d3ebbfd689654d3a-s.p.woff2": {
+      "path": "/assets/reference/media/2f5cd643dbe72bba.woff2",
+      "bytes": 10052,
+      "sha256": "c36f509c0a8f9f85f29cb44bc8701d8a9e0b14c499e77a884f789ead7093a7ac"
+    },
+    "https://acem-sysu.com/_next/static/media/df0a9ae256c0569c-s.woff2": {
+      "path": "/assets/reference/media/ffa0f560d6678f3e.woff2",
+      "bytes": 10280,
+      "sha256": "8db00ff46c67b22cda8bed865acf7077651cac8d2841d5b40980556b48961931"
+    },
+    "https://acem-sysu.com/_next/static/media/e40af3453d7c920a-s.woff2": {
+      "path": "/assets/reference/media/6198c9f27c3270b2.woff2",
+      "bytes": 4036,
+      "sha256": "b2529fba93fd07a50ffb8fc3d103eb04b0c298d4f6564d2833c44fde286de7e4"
+    },
+    "https://acem-sysu.com/_next/static/media/ef4d5661765d0e49-s.woff2": {
+      "path": "/assets/reference/media/ccaa611ffac0a852.woff2",
+      "bytes": 4336,
+      "sha256": "311098be73eac339128f0b5a6e33d72645b6f87488541fdf467c402152d297fd"
+    },
+    "https://acem-sysu.com/assets/lux/1783352806416-lux-lux-member-pi-portrait.jpg": {
+      "path": "/assets/reference/media/f0819e7743fadbdb.jpg",
+      "bytes": 6152,
+      "sha256": "ab1c236698e2eb432b6b36624d8acdb50c4dfedd1c1f686ffbae662fb0a7f7f2"
+    },
+    "https://acem-sysu.com/_next/static/media/e4af272ccee01ff0-s.p.woff2": {
+      "path": "/assets/reference/media/8cc62d3b941ab7d2.woff2",
+      "bytes": 48432,
+      "sha256": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4"
+    },
+    "https://acem-sysu.com/assets/lux/1783352818762-lux-lux-member-guowen-he-portrait.jpg?variant=thumb": {
+      "path": "/assets/reference/media/5c93d338b2897376.jpg",
+      "bytes": 7292,
+      "sha256": "d2988a58dc8991c0d853696930cce9112702078bd381b4d4baaf4762c84d5f58"
+    },
+    "https://acem-sysu.com/assets/lux/1783352807222-lux-lux-member-yunbo-lu-portrait.jpg?variant=thumb": {
+      "path": "/assets/reference/media/e4ee666bbac2a2b2.jpg",
+      "bytes": 29090,
+      "sha256": "6bdc866aec803674253c69ba4d64ab65cb17b33dedfcc64fbf5dcd78bbcc86ca"
+    },
+    "https://acem-sysu.com/assets/lux/1783352811670-lux-lux-member-xiang-weng-portrait.jpg?variant=thumb": {
+      "path": "/assets/reference/media/0ab38a443b8f9b8c.jpg",
+      "bytes": 41280,
+      "sha256": "bd49fdde16e6d3f052baf28fb1a7ec8dcff154f5939df473acbcd95269abc53f"
+    },
+    "https://acem-sysu.com/assets/lux/1783352827111-lux-lux-member-jingyu-li-portrait.jpg?variant=thumb": {
+      "path": "/assets/reference/media/98442c5c5b302c99.jpg",
+      "bytes": 30110,
+      "sha256": "dcc043df2daff17101542db110562a69556181c624f1d4e112dfe846cacf49e4"
+    },
+    "https://acem-sysu.com/assets/lux/1783352834357-lux-lux-member-xiaodong-huang-portrait.jpg?variant=thumb": {
+      "path": "/assets/reference/media/5a5983c7f81e7879.jpg",
+      "bytes": 14604,
+      "sha256": "953a50022a16067dab0b88d4faa4aec78bff3013b20529d9dc4743754fb9aaff"
+    },
+    "https://acem-sysu.com/assets/lux/1783352837185-lux-lux-member-ganquan-zeng-portrait.jpg?variant=thumb": {
+      "path": "/assets/reference/media/5fb8cbdcfaf8ea7c.jpg",
+      "bytes": 19022,
+      "sha256": "2038396c9af5131e607ce390aa18ce939349c98c66987c2e5586391d90044646"
+    },
+    "https://acem-sysu.com/assets/lux/1783352844020-lux-lux-member-jiayin-su-portrait.jpg?variant=thumb": {
+      "path": "/assets/reference/media/d99d10153a37da96.jpg",
+      "bytes": 15500,
+      "sha256": "157f14475c98aad0605ab8f4eeb15ad877846c3be355ead2fd0bacc1713529f3"
+    },
+    "https://acem-sysu.com/assets/lux/1783352850706-lux-lux-member-jingcheng-lai-portrait.jpg?variant=thumb": {
+      "path": "/assets/reference/media/2bd067418024726e.jpg",
+      "bytes": 5312,
+      "sha256": "5a0339bec1ae0809e6f3e3c61280f76021b3eb15e7779aca216b40339609a3ef"
+    },
+    "https://acem-sysu.com/assets/lux/1783352848434-lux-lux-member-xiyao-bai-portrait.jpg?variant=thumb": {
+      "path": "/assets/reference/media/3afe2477868dad82.jpg",
+      "bytes": 11622,
+      "sha256": "035b096980143be8c3a6d76af660dc2e1bae6b16099c854f32ba91ddcad65cd6"
+    },
+    "https://acem-sysu.com/assets/lux/1783410906871-1.png": {
+      "path": "/assets/reference/media/db9545144490dd7e.png",
+      "bytes": 69884,
+      "sha256": "c28ad73537230337c1f1537114aa43e33dfeec92209f1ea2fe307d7d9155f66a"
+    },
+    "https://acem-sysu.com/assets/lux/1783410940618-2.png": {
+      "path": "/assets/reference/media/e41906a8f8a8c820.png",
+      "bytes": 56178,
+      "sha256": "f46c3b0a1044c128dff7c1c38ef6a718522098aa1bfbed05caa7bbf8c3a652f2"
+    },
+    "https://acem-sysu.com/assets/lux/1783955669531-he2022acp.jpg": {
+      "path": "/assets/reference/media/11121527f5f1a076.jpg",
+      "bytes": 86502,
+      "sha256": "aa590a2847f9ce13e98034ec9d9496198ebd1f112e9c783cb847b318e8da1b23"
+    },
+    "https://acem-sysu.com/assets/lux/1783423618842-345.jpg": {
+      "path": "/assets/reference/media/31bb4ffaf1b7be41.jpg",
+      "bytes": 124004,
+      "sha256": "db89e90dbef6f8f79cff81319608c8fe6d7f46ea31427bf8688226a0c1480124"
+    },
+    "https://acem-sysu.com/assets/lux/1783956018171-hec2026estair.jpg": {
+      "path": "/assets/reference/media/29c166cdce6287f4.jpg",
+      "bytes": 82550,
+      "sha256": "29e47e62f900712872259c9a8f3f64e470a085c665b60a98a997733af9ef1169"
+    },
+    "https://acem-sysu.com/assets/lux/1783956019263-hegw2023acp.jpg": {
+      "path": "/assets/reference/media/03590192c8f60f49.jpg",
+      "bytes": 79738,
+      "sha256": "1b81c5d38410838c5e886907d50cd359d646198a9a8fefe4bc98ffa244c36250"
+    },
+    "https://acem-sysu.com/assets/lux/1783412228675-789.jpg": {
+      "path": "/assets/reference/media/260ceaafd3114a6d.jpg",
+      "bytes": 533442,
+      "sha256": "24015d16326bc18269e7c019c7d6551d03ab5f7e133be2bf11d2a24824330c80"
+    },
+    "https://acem-sysu.com/assets/lux/1783956020557-lijy2025acp.jpg": {
+      "path": "/assets/reference/media/4b11f6ba1f1a63f7.jpg",
+      "bytes": 113330,
+      "sha256": "b2bb961194984c694c649f3cd1776d4ff9031c49e688311da9a591fc53aea0d2"
+    },
+    "https://acem-sysu.com/assets/lux/1783956023269-lishuai2025acp.jpg": {
+      "path": "/assets/reference/media/523fe61e8bbbf07f.jpg",
+      "bytes": 100904,
+      "sha256": "fe9c5288289ecd9a0b97f9fa06b17944d51a20c1f70144491041b114f85860a5"
+    },
+    "https://acem-sysu.com/assets/lux/1783956025449-liunx2024jes.jpg": {
+      "path": "/assets/reference/media/ebdcfe3e94cd8c71.jpg",
+      "bytes": 80918,
+      "sha256": "6bbab5bb9cfa3c913416bf6fc00ddb8279181db120fd55c1cd1ba8919ab8f0d5"
+    },
+    "https://acem-sysu.com/assets/lux/1783956028314-lux2023pnas.jpg": {
+      "path": "/assets/reference/media/b4225bea20c29545.jpg",
+      "bytes": 144972,
+      "sha256": "9cf6f2bd563ce4c799d6b5be052c1432fde328ff89e55bd221b2cf3c9efbcf08"
+    },
+    "https://acem-sysu.com/assets/lux/1783956033535-sun2024erl.jpg": {
+      "path": "/assets/reference/media/a752c181d5d7b3f8.jpg",
+      "bytes": 109086,
+      "sha256": "b587ad35b0264ab09846eed8a4f2453bbb940aa4fb178ab286f5494792c21936"
+    },
+    "https://acem-sysu.com/assets/lux/1783956029880-lux2025acp.jpg": {
+      "path": "/assets/reference/media/f7bc3e686570fba7.jpg",
+      "bytes": 163696,
+      "sha256": "96f694603316d304cc5b483d396d50ec6ee2ea97e123b96255d0cb7d01f95a8f"
+    },
+    "https://acem-sysu.com/assets/lux/1783956039244-tanws2023est.jpg": {
+      "path": "/assets/reference/media/c1923e7a4b66d3ad.jpg",
+      "bytes": 114282,
+      "sha256": "03bacf5f6b27736150c473fc78e260c8be8ac0cc9eca0b2aada76c2be40e53d5"
+    },
+    "https://acem-sysu.com/assets/lux/1783956036744-sunrz2026gmd.jpg": {
+      "path": "/assets/reference/media/9b9d2b2426daa973.jpg",
+      "bytes": 107748,
+      "sha256": "f3c04f59e9a8143afc2155870be7ef207e4566d5439cc72f218a389dfb72cf0c"
+    },
+    "https://acem-sysu.com/assets/lux/1783956040965-wang2022acp.jpg": {
+      "path": "/assets/reference/media/30f26a05f3c6e7f6.jpg",
+      "bytes": 88896,
+      "sha256": "2d1347b5baadbef432f012b7d1cf217868d63613504006068c123c4304e19d1a"
+    },
+    "https://acem-sysu.com/assets/lux/1783956043059-wanghl2024nsr.jpg": {
+      "path": "/assets/reference/media/a746b50e9f67244e.jpg",
+      "bytes": 98236,
+      "sha256": "8443260504da8d554dad4cebc8cbaf236654f64c43baf374ece6b82d684a4b4b"
+    },
+    "https://acem-sysu.com/assets/lux/1783956045220-wengx2026est.jpg": {
+      "path": "/assets/reference/media/cf4a4e6eea9c3cd7.jpg",
+      "bytes": 101018,
+      "sha256": "42a26fb0ae2fa784b36bff892475099354916f81f380c6bae4bd6562faac381e"
+    },
+    "https://acem-sysu.com/assets/lux/1783956680781-2022summer1.jpg": {
+      "path": "/assets/reference/media/0042867507dadef5.jpg",
+      "bytes": 63826,
+      "sha256": "cc9c55cea5b1b95127dd506d0c35f3fc137874dd6b601b448db6ed413dce427f"
+    },
+    "https://acem-sysu.com/assets/lux/1783956047566-yink2026cee.jpg": {
+      "path": "/assets/reference/media/13a5fbeb2a3f207b.jpg",
+      "bytes": 129268,
+      "sha256": "c8716348f8ef8a2f180574b931716df89286daaeab8a0ed93d50b14f1f561098"
+    },
+    "https://acem-sysu.com/assets/lux/1783956681408-2022summer3.jpg": {
+      "path": "/assets/reference/media/aa00c0637092cb53.jpg",
+      "bytes": 73340,
+      "sha256": "5226b180d4812eb6de46a03ea76280afdb72064e026946e1421ee32cdff10a6d"
+    },
+    "https://acem-sysu.com/assets/lux/1783956683089-2022summer4.jpg": {
+      "path": "/assets/reference/media/060b40741d26a59e.jpg",
+      "bytes": 57762,
+      "sha256": "324feaef67c45a3f8b852eeb26201a608d36bf301ee54a03bac7f68ffd6fab8b"
+    },
+    "https://acem-sysu.com/assets/lux/1783956883379-2023summer1.jpg": {
+      "path": "/assets/reference/media/b830723dcc72086b.jpg",
+      "bytes": 88436,
+      "sha256": "df3dfdb00617b3b0c469c5f5a2f69bc65f3d53f38f9e3b81b2c2ca4833d24fd2"
+    },
+    "https://acem-sysu.com/assets/lux/1783957038587-202411sysu100yr.jpg": {
+      "path": "/assets/reference/media/e963cc5940a05936.jpg",
+      "bytes": 71112,
+      "sha256": "e8d1d32bba636fb35ad91338fecb10564ebc6161fc0339afcd79aba765cb6557"
+    },
+    "https://acem-sysu.com/assets/lux/1783956884839-2023summer3.jpg": {
+      "path": "/assets/reference/media/19454fcd4cbe8c11.jpg",
+      "bytes": 121354,
+      "sha256": "e2279a3a58a07880848deff23f4da8f2b0b966fe696ca8120d9939f303ac8a0a"
+    },
+    "https://acem-sysu.com/assets/lux/1783957133199-2025summer1.jpg": {
+      "path": "/assets/reference/media/4c275c26d5266e1d.jpg",
+      "bytes": 87512,
+      "sha256": "15bba0ec856f4a5270e71e488a5f0876dd98b194e2f79ef56b7f09e185e96b9e"
+    },
+    "https://acem-sysu.com/assets/lux/1783957134961-2025summer2.jpg": {
+      "path": "/assets/reference/media/9ae4fd9ab6f43b82.jpg",
+      "bytes": 134982,
+      "sha256": "617dfcfc859859b5470035835f4281f8093e5118497fecba0f2133a2e26af5c6"
+    },
+    "https://acem-sysu.com/assets/lux/1783957214684-202505gca2.jpg": {
+      "path": "/assets/reference/media/6406eb4f31d383b8.jpg",
+      "bytes": 80728,
+      "sha256": "033b7741e80ad2e01b541441f5ffef8e761c59f2b997f05e2be9f0984a7c02b1"
+    },
+    "https://acem-sysu.com/assets/lux/1783957717228-1.jpg?variant=card": {
+      "path": "/assets/reference/media/8de935d95ebdc132.jpg",
+      "bytes": 27842,
+      "sha256": "f7bda5daaa8778b9c993197c8d2d7d62117bb10d0bb698b3d6be954e22394c58"
+    },
+    "https://acem-sysu.com/assets/lux/1783957312572-2026summer2.jpg": {
+      "path": "/assets/reference/media/57e66e059c5fc507.jpg",
+      "bytes": 72326,
+      "sha256": "87c918e507536e5c89cc08ad5774327c25abc7fa98e562fba00fb6a4a42a4e44"
+    },
+    "https://acem-sysu.com/assets/lux/1783957309796-2026summer1.jpg": {
+      "path": "/assets/reference/media/3200d339c87fac8b.jpg",
+      "bytes": 121714,
+      "sha256": "92cc455551943f78dbcac1d3f87e3b1cc9ee22d10a402af0da25525a6045c556"
+    },
+    "https://acem-sysu.com/assets/lux/1783957870130-2.png?variant=card": {
+      "path": "/assets/reference/media/480d3f2d2ffc81c3.png",
+      "bytes": 35836,
+      "sha256": "6f5d693823c90e110156f13ffdc361f1b8fd5645003bab10681bb51b361bcd41"
+    },
+    "https://acem-sysu.com/assets/lux/1783958131360-3.png?variant=card": {
+      "path": "/assets/reference/media/6bc135269655192b.png",
+      "bytes": 77386,
+      "sha256": "5d27d1005c4b3fd9d89b1e32b640b7f5fc01d0affdfe9f43ccfb5d8d5aecd619"
+    },
+    "https://acem-sysu.com/assets/lux/1783958418932-5.webp?variant=card": {
+      "path": "/assets/reference/media/cacf418031ec2ac5.webp",
+      "bytes": 47484,
+      "sha256": "8bd1c94d4916d22e1b2b5e6f0d48562ed8b92f6eba2c53afb517804373ecc5bf"
+    },
+    "https://acem-sysu.com/assets/lux/1783958817358-7.jpg?variant=card": {
+      "path": "/assets/reference/media/b017848a3e101d47.jpg",
+      "bytes": 24168,
+      "sha256": "646dd05e023879abba41f56382bb22e22538f43a3913669a7b6c6e01f742dde3"
+    },
+    "https://acem-sysu.com/assets/lux/1783958534826-news-url-https-mp-weixin-qq-com-s-ewla-m-uhjtijof2edtk8q.jpg?variant=card": {
+      "path": "/assets/reference/media/10e01ad5376720ed.jpg",
+      "bytes": 112890,
+      "sha256": "1b0c99506bcb0b462bbeeef294e94f3beff4d614c29584951c9c72dc29a9da23"
+    },
+    "https://acem-sysu.com/assets/lux/member-XiaoYang.jpg": {
+      "path": "/assets/reference/media/f120df90e639114c.jpg",
+      "bytes": 36600,
+      "sha256": "f48db69f93caaa3e1f89ce09819c546e10ee14c564c109d3493f1fb8d3235f2f"
+    },
+    "https://acem-sysu.com/assets/lux/member-XinyuYin.jpg": {
+      "path": "/assets/reference/media/a764ce713f810e5e.jpg",
+      "bytes": 64248,
+      "sha256": "2109742475579d1f9323697150887b591b84156d9bc7199591be2fcdbb31ac4d"
+    },
+    "https://acem-sysu.com/assets/lux/1783959899255-r3.jpg": {
+      "path": "/assets/reference/media/185ac8c5fe88fd04.jpg",
+      "bytes": 312314,
+      "sha256": "dae3172b254213208d36f418bb617f884db2b3282027a0daf05e2049357974b6"
+    },
+    "https://acem-sysu.com/assets/lux/1783960468826-r4.jpg": {
+      "path": "/assets/reference/media/50e22d70b2ee4b67.jpg",
+      "bytes": 245270,
+      "sha256": "5062fccd618c77442bcd3d1199aa4945f131d2a01c2395dd13b9917b02a3812a"
+    },
+    "https://acem-sysu.com/assets/lux/member-YangyangCao.jpg": {
+      "path": "/assets/reference/media/0e1e92121ed7af2a.jpg",
+      "bytes": 41585,
+      "sha256": "fb9ec1ac9063044d41da40b9d492774c761c8a4700bacfd15c79226389854446"
+    },
+    "https://acem-sysu.com/assets/lux/member-ZifengRao.jpg": {
+      "path": "/assets/reference/media/0d5fbe7679861c10.jpg",
+      "bytes": 74694,
+      "sha256": "6b97fc267e153fca02f5414549cca0e78ac8ec072bb939d238fe831465045461"
+    },
+    "https://acem-sysu.com/assets/paper-badges/badge-new.png": {
+      "path": "/assets/reference/media/634c1f32f053b217.png",
+      "bytes": 93748,
+      "sha256": "5e0a8398c5ed2a08aba063192d50b7cc33b12bc83b2870c404631240ec1877ec"
+    },
+    "https://acem-sysu.com/assets/paper-badges/badge-featured.png": {
+      "path": "/assets/reference/media/7f5d6c62cb2a42d2.png",
+      "bytes": 111420,
+      "sha256": "6de95c305e8591bcd1009afaaffc0cd27b586834eb27ed5abc9a9873fb7c1632"
+    },
+    "https://acem-sysu.com/assets/paper-badges/badge-team.png": {
+      "path": "/assets/reference/media/aecc6a4bec399023.png",
+      "bytes": 94582,
+      "sha256": "0276e009120bd1c24faaadf960150714e32c8658c034a475fcc2ab62d381d3c7"
+    },
+    "https://acem-sysu.com/assets/lux/member-TianzeLi.jpg": {
+      "path": "/assets/reference/media/ed103137fa725e39.jpg",
+      "bytes": 185660,
+      "sha256": "22111d649958e6c7718c2391ead8649a5e5562bccadf1dd135cd7ed640fdd89c"
+    },
+    "https://acem-sysu.com/uploads/1789889300173-2367186c.jpg": {
+      "path": "/assets/reference/media/c1502765a6f355ee.jpg",
+      "bytes": 32473,
+      "sha256": "70720f16d7f0c0c0d425f61e41ae2476533d2596c34c878f6a3fcff8e8792d5f"
+    },
+    "https://acem-sysu.com/favicon.ico": {
+      "path": "/assets/reference/media/ce62ec0965deb2b8.ico",
+      "bytes": 25931,
+      "sha256": "2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932"
+    },
+    "https://acem-sysu.com/uploads/1787214928712-afadacf9.jpg": {
+      "path": "/assets/reference/media/9b9a71f53c2012bc.jpg",
+      "bytes": 584362,
+      "sha256": "aef0b2712adcffe900bf05f3b6f0c2b76e85cf21c758ba5be3a6ebed0de2c4d3"
+    },
+    "https://acem-sysu.com/uploads/1789893058483-e4f3ba17.jpg": {
+      "path": "/assets/reference/media/e543e061070f0f5b.jpg",
+      "bytes": 1127250,
+      "sha256": "8366baa1a27b441c1a0d6b5f699e5fbf00ee65fbf18b039e97804d518ce91143"
+    },
+    "https://acem-sysu.com/uploads/1793430801671-4d11b6bf.jpg": {
+      "path": "/assets/reference/media/25db529dbeb30094.jpg",
+      "bytes": 12336,
+      "sha256": "20577cc5f076dd73cb3d7308b46751785d010c8b03bc8c02d57b1d21cd032a68"
+    },
+    "https://acem-sysu.com/uploads/1789907281584-126ca864.jpg": {
+      "path": "/assets/reference/media/0789cdbdd9abe82b.jpg",
+      "bytes": 596963,
+      "sha256": "3c6b6460e87914dc3924f2d076e147bbef4d6336f44bf694e1aff87d11901312"
+    },
+    "https://acem-sysu.com/uploads/1789907869131-fb2dcac9.jpg": {
+      "path": "/assets/reference/media/07fb6cb9efe8589a.jpg",
+      "bytes": 156759,
+      "sha256": "90f6c0ab792c183776a449bcf6bcd775d9ff2d6158e8bb579b2f815d8434958f"
+    },
+    "https://acem-sysu.com/uploads/1789977672912-582245ee.jpg": {
+      "path": "/assets/reference/media/1b16e4fabd11feca.jpg",
+      "bytes": 537305,
+      "sha256": "c1e57289fcd64ec55135ce0b9064ee72780c990a9e242bc60fcdade6796d1b6b"
+    },
+    "https://acem-sysu.com/uploads/1793520066048-4caf021e.png": {
+      "path": "/assets/reference/media/f7cdfa0003c584f1.png",
+      "bytes": 414969,
+      "sha256": "fac0b4077089a647daf0086823ed3767f9fc4531c53435fc9cba572ba60bfb3c"
+    },
+    "https://acem-sysu.com/uploads/1789891309174-24ff4c6e.jpg": {
+      "path": "/assets/reference/media/20e61f1108112d3c.jpg",
+      "bytes": 8012482,
+      "sha256": "f79ccc2f33bb7b1130376a3dc09496f32193fb56850fe8749a707dc43547ad9a"
+    },
+    "https://acem-sysu.com/assets/lux/1783352824556-lux-lux-member-haofan-wang-portrait.jpg?variant=thumb": {
+      "path": "/assets/reference/media/2f3137e7e5342675.jpg",
+      "bytes": 24082,
+      "sha256": "d7a5661eeae1a564eeecbfc12568fdaa892afd9984514c62a136597bb5e94f59"
+    },
+    "https://acem-sysu.com/assets/lux/1783352857387-lux-lux-member-cheng-he-portrait.jpg": {
+      "path": "/assets/reference/media/4240be1ef45bdde8.jpg",
+      "bytes": 27883,
+      "sha256": "e4a9669fe3366c4996c7bab21964a03a92fc94cc59df41c2997429974a39bb2b"
+    },
+    "https://acem-sysu.com/assets/lux/1783957717228-1.jpg": {
+      "path": "/assets/reference/media/8a5db2caf6b02e88.jpg",
+      "bytes": 27842,
+      "sha256": "f7bda5daaa8778b9c993197c8d2d7d62117bb10d0bb698b3d6be954e22394c58"
+    },
+    "https://acem-sysu.com/assets/lux/1785124291063-fengyizhang.jpg": {
+      "path": "/assets/reference/media/3ded89ae98c83e57.jpg",
+      "bytes": 41518,
+      "sha256": "33a8bfef165d0e96f739032b3f1ad5c5c23088bf9f1d025d54a3dd654cc25399"
+    },
+    "https://acem-sysu.com/assets/lux/1783352852068-lux-lux-member-haolin-wang-portrait.jpg": {
+      "path": "/assets/reference/media/58208950fd1610bf.jpg",
+      "bytes": 49671,
+      "sha256": "482fcedbe616f4cdea173a0c662e878c088b9dbfb37dfd6ed2651800921ebcea"
+    },
+    "https://acem-sysu.com/assets/lux/member-HouzhiDing.jpg": {
+      "path": "/assets/reference/media/9e65b85fe00e7faf.jpg",
+      "bytes": 25902,
+      "sha256": "487456b177b99a0e5fdec55458be983f34a306983c9c4f041f62e989deea4e74"
+    },
+    "https://acem-sysu.com/assets/lux/1785124354296-mengqu.jpg": {
+      "path": "/assets/reference/media/0360f08479f8ccd4.jpg",
+      "bytes": 51688,
+      "sha256": "8ff8747f240a21ea90a283c5a5964aac173aa9c77a5b4e5faed0ac9ee6bf13cd"
+    },
+    "https://acem-sysu.com/assets/lux/member-HanXiao.jpg": {
+      "path": "/assets/reference/media/7a9f00164e459e6a.jpg",
+      "bytes": 79058,
+      "sha256": "91c6110c9fa15f1fafd038661d56f7a7e6b8e86775fa6c4a2da277c7efa0e576"
+    },
+    "https://acem-sysu.com/assets/lux/member-JiFang.jpg": {
+      "path": "/assets/reference/media/ca95e25b8730d4e8.jpg",
+      "bytes": 66205,
+      "sha256": "74805122aa23fac3fd61bc1d2d99989448645a883d9dc1cadb9c703d881d540e"
+    },
+    "https://acem-sysu.com/assets/lux/member-RuizeSun.jpg": {
+      "path": "/assets/reference/media/6b9c3b43e6b1a4a5.jpg",
+      "bytes": 31535,
+      "sha256": "809793c1293e78a11b956a96147007b4e592d9ff620fc96c5c1927dcdbfcb8c3"
+    },
+    "https://acem-sysu.com/assets/lux/member-WanshanTan.jpg": {
+      "path": "/assets/reference/media/18cd9a61d6801c05.jpg",
+      "bytes": 14902,
+      "sha256": "971a412f472fde63ba9a2237be339ab35cf1994e6fe4719a5c8a7b49c6effe7d"
+    },
+    "https://acem-sysu.com/assets/lux/member-XiaoDeng.jpg": {
+      "path": "/assets/reference/media/e81a37367a284361.jpg",
+      "bytes": 34040,
+      "sha256": "d03ad52cad70acd8c3f645643934c9e8c605f0e4bd7f0de1e4b006291d446f59"
+    },
+    "https://acem-sysu.com/assets/lux/member-SiyiLiu.jpg": {
+      "path": "/assets/reference/media/b699713b857f0645.jpg",
+      "bytes": 175039,
+      "sha256": "71f080e8b6646a8ea7d157528f421546e1453fb9cea09d2a732c4703ae8a8266"
+    },
+    "https://acem-sysu.com/assets/lux/member-NanxiLiu.jpg": {
+      "path": "/assets/reference/media/e5155bfa4e587c3d.jpg",
+      "bytes": 194494,
+      "sha256": "cd2a9e1eceaf1b76d9f6a0d72c54fa6ebeba686f8ec75eb8d44b831fe21b0c8e"
+    }
+  }
+}

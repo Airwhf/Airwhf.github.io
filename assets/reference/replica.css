@@ -1,0 +1,8 @@
+/* Local behavior support only. Visual styling is retained from the reference. */
+[hidden] { display: none !important; }
+.replica-load-error { padding: 28px; margin: 30px auto; max-width: 1180px; color: #842222; }
+.replica-empty { padding: 48px 24px; text-align: center; color: #66716d; }
+@media (prefers-reduced-motion: reduce) {
+  .home-lab-life-track { animation: none !important; }
+  .custom-image-carousel-list, .news-carousel-list, .people-avatar-track { scroll-behavior: auto !important; }
+}

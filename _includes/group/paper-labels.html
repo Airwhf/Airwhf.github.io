@@ -1,0 +1,5 @@
+<div class="publication-labels">
+  {% include group/paper-topic.html paper=include.paper %}
+  {% assign paper_meta = site.data.publication_meta[include.paper.slug] %}
+  {% if paper_meta.team_paper == true %}<span class="publication-team-badge">{{ ui.team_paper }}</span>{% endif %}
+</div>

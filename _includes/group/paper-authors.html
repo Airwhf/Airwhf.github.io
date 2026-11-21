@@ -1,0 +1,6 @@
+{%- assign highlighted_name_en = include.person.name_en | downcase -%}
+{%- for author in include.paper.authors -%}
+  {%- assign author_name = author | remove: '#' | remove: '*' | strip | downcase -%}
+  {%- if include.person and author_name == highlighted_name_en or include.person and author_name == include.person.name -%}<strong class="publication-current-author">{{ author | replace: '#', '*' | escape }}</strong>{%- else -%}{{ author | replace: '#', '*' | escape }}{%- endif -%}
+  {%- unless forloop.last -%}, {% endunless -%}
+{%- endfor -%}

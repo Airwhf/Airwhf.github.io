@@ -1,0 +1,74 @@
+{% assign home_areas = research_areas %}
+<section class="editorial-hero hero-minimal hero-text-light" data-home-hero="true">
+  <img class="editorial-hero-image" fetchpriority="high" alt="{{ g.hero_image_alt[lang] | escape }}" src="{{ g.hero_image | relative_url }}" width="2172" height="724">
+  <div class="editorial-hero-shade"></div>
+  <div class="editorial-hero-content">
+    <h1>{{ g.hero_title[lang] }}</h1>
+    {% if lang == 'zh' %}<p class="hero-title-en" lang="en">{{ g.hero_title.en }}</p>{% endif %}
+    <ul class="hero-research-topics">{% for topic in g.hero_topics[lang] %}<li><span>{{ topic }}</span>{% if lang == 'zh' %}<span class="hero-topic-en" lang="en">{{ g.hero_topics.en[forloop.index0] }}</span>{% endif %}</li>{% endfor %}</ul>
+    <div class="hero-actions">
+      <a class="button-link" href="{{ prefix | append: '/research/' | relative_url }}">{{ ui.home_cta }}</a>
+      <a class="ghost-button ghost-button-on-dark" href="{{ prefix | append: '/join/' | relative_url }}">{{ ui.join_cta }}</a>
+    </div>
+  </div>
+</section>
+<section class="section editorial-section research-editorial research-minimal-index home-research-section">
+  <div class="section-inner">
+    <div class="editorial-heading section-heading-actions">{% include group/section-title.html key='research_title' %}<a class="text-link section-more-link" href="{{ prefix | append: '/research/' | relative_url }}">{{ ui.research_more }}</a></div>
+    <div class="research-list home-research-question-list">{% for area in home_areas %}{% include group/research-card.html area=area index=forloop.index0 %}{% endfor %}</div>
+  </div>
+</section>
+<section class="section home-overview">
+  <div class="section-inner home-overview-grid">
+    <section class="home-news" aria-labelledby="home-news-title">
+      <div class="section-heading section-heading-actions">
+        {% include group/section-title.html key='news_title' id='home-news-title' %}
+        <a class="text-link section-more-link" href="{{ prefix | append: '/news/' | relative_url }}">{{ ui.news_more }}</a>
+      </div>
+      <div class="news-timeline">{% for item in home_news limit:3 %}{% include group/news-card.html item=item %}{% else %}<p class="muted">{% if lang == 'zh' %}暂无新闻动态。{% else %}No updates yet.{% endif %}</p>{% endfor %}</div>
+    </section>
+    <section class="home-team" aria-labelledby="home-team-title">
+      <div class="section-heading section-heading-actions">
+        {% include group/section-title.html key='team_title' id='home-team-title' %}
+        <a class="text-link section-more-link" href="{{ prefix | append: '/team/' | relative_url }}">{{ ui.team_more }}</a>
+      </div>
+      <div class="home-team-list">
+        {% for person in site.data.members %}
+        <article class="home-person">
+          {% include group/avatar.html person=person class='home-person-avatar' %}
+          <div>
+            <h3><a href="{{ prefix | append: '/team/' | append: person.id | append: '/' | relative_url }}">{% if lang == 'zh' %}{{ person.name }}{% else %}{{ person.name_en }}{% endif %}</a></h3>
+            <p>{% if lang == 'zh' %}{{ person.role }}{% else %}{{ person.role_en }}{% endif %}</p>
+            <a class="text-link" href="{{ prefix | append: '/team/' | append: person.id | append: '/' | relative_url }}">{{ ui.profile }}</a>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+</section>
+<section class="section custom-image-section">
+  <div class="section-inner">
+    <div class="section-heading">{% include group/section-title.html key='highlights' %}</div>
+    <div class="custom-image-carousel-shell" data-active-index="0">
+      <div class="custom-image-carousel-list" tabindex="0" role="region" aria-label="{{ ui.highlights }}">
+        {% for slide in site.data.highlights %}
+        <figure class="custom-image-figure custom-image-carousel-item">
+          <img class="custom-image-media" src="{{ slide.image | relative_url }}" alt="{{ slide.alt[lang] | escape }}" loading="lazy" width="1600" height="900">
+        </figure>
+        {% endfor %}
+      </div>
+      <div class="custom-image-carousel-controls">
+        <button class="custom-image-carousel-arrow custom-image-carousel-arrow-prev" type="button" aria-label="{% if lang == 'zh' %}上一项{% else %}Previous figure{% endif %}">‹</button>
+        <div class="custom-image-carousel-dots">{% for slide in site.data.highlights %}<button class="custom-image-carousel-dot{% if forloop.first %} custom-image-carousel-dot-active{% endif %}" type="button" aria-label="{{ slide.alt[lang] | escape }}"></button>{% endfor %}</div>
+        <button class="custom-image-carousel-arrow custom-image-carousel-arrow-next" type="button" aria-label="{% if lang == 'zh' %}下一项{% else %}Next figure{% endif %}">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section editorial-section papers-feature papers-bibliography">
+  <div class="section-inner">
+    <div class="editorial-heading section-heading-actions">{% include group/section-title.html key='publications' %}<a class="text-link section-more-link" href="{{ prefix | append: '/outputs/' | relative_url }}">{{ ui.papers_more }}</a></div>
+    <div class="publication-compact-list home-publication-list">{% for paper in featured_papers %}{% include group/paper-compact.html paper=paper show_links=true hide_badge=true %}{% endfor %}</div>
+  </div>
+</section>

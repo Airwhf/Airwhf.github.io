@@ -1,0 +1,4 @@
+<h2 class="section-title"{% if include.id %} id="{{ include.id }}"{% endif %}>
+  <span class="section-title-main">{{ ui[include.key] }}</span>
+  {% if lang == 'zh' %}<span class="section-title-en" lang="en">{{ site.data.ui.en[include.key] }}</span>{% endif %}
+</h2>

@@ -1,0 +1,66 @@
+{
+  "checks": [
+    "Admin navigation includes papers and news",
+    "Existing non-team news remains manageable but hidden",
+    "New publication selector contains team papers only",
+    "Create manual award with optional empty link; news and home display it",
+    "Home checkbox affects home only",
+    "Hide removes public news but keeps manager record",
+    "Hidden filter includes blocked and manually hidden entries",
+    "Publication preview uses original title, first author, tags and online date",
+    "Publication save uses linked paper and online date",
+    "Already linked publications cannot be duplicated",
+    "Unsaved edits prompt before switching",
+    "Cancel switch preserves text",
+    "Non-team existing news cannot enable public display",
+    "Paper deep link opens requested record",
+    "Non-team paper cannot request publication news or require online date",
+    "Public data exposes only the six team papers, independent of selected flag",
+    "Both languages: public pages, fragments, statistics and search are team-only; member retains 14 papers",
+    "News endpoint enforces management session token",
+    "Real repository retains all original 15 papers and 3 news records"
+  ],
+  "layouts": [
+    {
+      "page": "news",
+      "width": 1283,
+      "scroll": 1283
+    },
+    {
+      "page": "papers",
+      "width": 1283,
+      "scroll": 1283
+    },
+    {
+      "page": "news",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "page": "papers",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "page": "news",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "page": "papers",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "page": "news",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "page": "papers",
+      "width": 320,
+      "scroll": 320
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-21",
+  "passed": true,
+  "isolation": "Temporary destination only; source publication files and metadata unchanged",
+  "checks": [
+    "Copied publication/front-matter template parses",
+    "Filename slug matches metadata and news paper_id",
+    "Featured/team/research flags appear in generated data",
+    "English and Chinese author names associate with both member pages",
+    "New records appear in homepage, news and PDF lists in both locales",
+    "Detailed paper cards contain team labels",
+    "Documentation templates excluded from public build",
+    "Production preview still contains original 15 papers"
+  ]
+}

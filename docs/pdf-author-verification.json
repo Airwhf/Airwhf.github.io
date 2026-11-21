@@ -1,0 +1,46 @@
+{
+  "checks": [
+    "New papers default to syncing news, with no invented online date",
+    "Known first author automatically qualifies as team paper",
+    "Print-only DOI metadata leaves online date blank",
+    "Real PDF identifies Yiming Liu, not coauthor Yang Zhang",
+    "PDF fills actual online date and missing publication date",
+    "Evidence includes page and quoted correspondence/online lines",
+    "Manual team override survives PDF reanalysis",
+    "Automatic team judgement can be restored",
+    "Manual unchecking of correspondent is preserved",
+    "Saving creates online-dated news and persists automatic team mode",
+    "News shows synchronized article information and labels",
+    "Edits synchronize title, manual team choice and online date to news",
+    "Manual date and team override survive reload and PDF reanalysis",
+    "Being only a coauthor does not qualify before corresponding evidence",
+    "Yang Zhang as corresponding author automatically qualifies",
+    "Changing correspondent updates automatic team rule",
+    "Manual false correspondent remains false on repeated analysis",
+    "Conflicting online sources require a choice",
+    "Choosing PDF date resolves conflict without changing print date",
+    "PDF can precede DOI import",
+    "Importing authors reruns analysis for the already uploaded PDF",
+    "Wrong PDF DOI produces an error rather than applying labels",
+    "Real repository unchanged, with original online dates retained"
+  ],
+  "layouts": [
+    {
+      "viewport": 1283,
+      "scroll": 1283
+    },
+    {
+      "viewport": 768,
+      "scroll": 768
+    },
+    {
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "viewport": 320,
+      "scroll": 320
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,3 @@
+{% include group/context.html %}
+{% assign page_template = 'group/' | append: page.kind | append: '.html' %}
+{% include {{ page_template }} %}

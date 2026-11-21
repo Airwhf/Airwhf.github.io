@@ -1,0 +1,79 @@
+{
+  "pages": [],
+  "interactions": [
+    "mobile menu and Escape",
+    "mobile research expansion",
+    "language switch",
+    "desktop research hover",
+    "figure carousel controls",
+    "research tabs and associated papers",
+    "all 15 papers and pagination",
+    "Chinese name search and empty result",
+    "area filter and detailed paper",
+    "statistics, three projects, and software tabs",
+    "topic exploration",
+    "news filters",
+    "member profile and retained-path language switch",
+    "six publication PDFs"
+  ],
+  "errors": [],
+  "failedResponses": [],
+  "externalRequests": [],
+  "date": "2026-11-20",
+  "responsive_check": {
+    "pages": 18,
+    "widths": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "checks": 72,
+    "result": "passed before final mobile interaction and journal wrapping fixes; final screenshots rechecked six key routes"
+  },
+  "final_screenshots": [
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/rsaq-group-home.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/rsaq-group-mobile.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/rsaq-group-team.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/rsaq-group-outputs.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/rsaq-group-research.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/rsaq-group-english.png"
+  ],
+  "local_links": [
+    {
+      "build": "_site",
+      "baseurl": "",
+      "unique_local_paths": 41,
+      "missing": [],
+      "bad_baseurl": [],
+      "data_keys": [
+        "papers",
+        "directions",
+        "news"
+      ],
+      "excluded_files_absent": true
+    },
+    {
+      "build": "/tmp/group-personalization/baseurl",
+      "baseurl": "/group",
+      "unique_local_paths": 41,
+      "missing": [],
+      "bad_baseurl": [],
+      "data_keys": [
+        "papers",
+        "directions",
+        "news"
+      ],
+      "excluded_files_absent": true
+    }
+  ],
+  "build": {
+    "command": "ruby scripts/site.rb build --strict_front_matter --safe",
+    "result": "passed"
+  },
+  "original_publications": {
+    "retained_unchanged": 14,
+    "added": 1
+  },
+  "publication_state": "Local files only; no commit, push or deployment."
+}

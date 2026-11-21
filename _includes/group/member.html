@@ -1,0 +1,41 @@
+{% assign member = site.data.members | where: 'id', page.member_id | first %}
+{% assign member_lead_papers = '' | split: ',' %}
+{% assign member_coauthored_papers = '' | split: ',' %}
+{% assign member_name_en = member.name_en | downcase %}
+{% for paper in all_papers %}
+  {% assign member_is_lead_author = false %}
+  {% assign member_is_author = false %}
+  {% for author in paper.authors %}
+    {% assign author_name = author | remove: '#' | remove: '*' | strip | downcase %}
+    {% assign author_marker = author | strip | slice: -1, 1 %}
+    {% if author_name == member_name_en or author_name == member.name %}
+      {% assign member_is_author = true %}
+      {% if forloop.first or author_marker == '#' or author_marker == '*' %}
+        {% assign member_is_lead_author = true %}
+        {% break %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  {% if member_is_lead_author %}
+    {% assign member_lead_papers = member_lead_papers | push: paper %}
+  {% elsif member_is_author %}
+    {% assign member_coauthored_papers = member_coauthored_papers | push: paper %}
+  {% endif %}
+{% endfor %}
+<section class="interior-content member-content"><div class="section-inner">
+  <a class="text-link member-back" href="{{ prefix | append: '/team/' | relative_url }}">{{ ui.team_title }}</a>
+  <div class="member-layout">
+    <div>{% include group/person.html person=member %}</div>
+    <section class="member-publications">
+      <h1>{% if lang == 'zh' %}参与发表的论文{% else %}Publications{% endif %}</h1>
+      <section class="member-publication-group" aria-labelledby="member-lead-papers">
+        <h2 id="member-lead-papers">{% if lang == 'zh' %}第一作者或通讯作者{% else %}First or corresponding author{% endif %}</h2>
+        <div class="publication-compact-list">{% for paper in member_lead_papers %}{% include group/paper-compact.html paper=paper highlight_author=member %}{% else %}<p class="member-publication-empty">{% if lang == 'zh' %}暂无收录。{% else %}No papers listed yet.{% endif %}</p>{% endfor %}</div>
+      </section>
+      <section class="member-publication-group" aria-labelledby="member-coauthored-papers">
+        <h2 id="member-coauthored-papers">{% if lang == 'zh' %}共同作者{% else %}Coauthor{% endif %}</h2>
+        <div class="publication-compact-list">{% for paper in member_coauthored_papers %}{% include group/paper-compact.html paper=paper highlight_author=member %}{% else %}<p class="member-publication-empty">{% if lang == 'zh' %}暂无收录。{% else %}No papers listed yet.{% endif %}</p>{% endfor %}</div>
+      </section>
+    </section>
+  </div>
+</div></section>

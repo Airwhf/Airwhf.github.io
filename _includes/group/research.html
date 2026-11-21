@@ -1,0 +1,18 @@
+{% include group/intro.html title=ui.research_title key='research_title' %}
+{% assign active_index = page.area_index | default: 0 %}{% if active_index >= research_areas.size %}{% assign active_index = 0 %}{% endif %}{% assign active = research_areas[active_index] %}
+<section class="interior-content research-content"><div class="section-inner research-layout">
+  <nav class="research-anchor-nav research-sidebar" role="tablist" aria-label="{{ ui.direction }}" aria-orientation="vertical">
+    {% for area in research_areas %}<button id="area-tab-{{ area.id }}" data-area="{{ area.id }}" class="research-anchor-link{% if forloop.index0 == active_index %} is-active{% endif %}" aria-controls="research-panel" aria-selected="{% if forloop.index0 == active_index %}true{% else %}false{% endif %}" role="tab" tabindex="{% if forloop.index0 == active_index %}0{% else %}-1{% endif %}" type="button"><img src="{{ area.card_image | relative_url }}" alt=""><span class="research-anchor-label">{{ area.label[lang] }}</span></button>{% endfor %}
+  </nav>
+  <div id="research-panel" class="research-panel" role="tabpanel" aria-labelledby="area-tab-{{ active.id }}" tabindex="0">
+    <article class="research-feature">
+      <img class="research-concept" src="{{ active.card_image | relative_url }}" alt="{{ active.card_image_alt[lang] }}">
+      <div class="research-feature-copy"><h2>{{ active.title[lang] }}</h2>{% if lang == 'zh' %}<p class="research-title-en" lang="en">{{ active.title.en }}</p>{% endif %}<ul class="research-focus-list">{% for topic in active.topics[lang] %}<li>{{ topic }}</li>{% endfor %}</ul></div>
+    </article>
+    <section class="research-publications" aria-labelledby="related-title">
+      <div class="interior-section-heading"><h3 id="related-title">{% if lang == 'zh' %}相关论文{% else %}Related publications{% endif %}</h3><a class="text-link" href="{{ prefix | append: '/outputs/' | relative_url }}?view=all&amp;area={{ active.id }}">{{ ui.papers_more }}</a></div>
+      <div class="publication-compact-list">{% for paper in papers %}{% assign meta = site.data.publication_meta[paper.slug] %}{% include group/paper-areas.html meta=meta %}{% if paper_area_ids contains active.id %}{% include group/paper-compact.html paper=paper hide_badge=true show_links=true %}{% endif %}{% endfor %}</div>
+    </section>
+    <details class="research-source"><summary>{% if lang == 'zh' %}论文配图与来源{% else %}Published figure and source{% endif %}</summary><figure><img src="{{ active.image | relative_url }}" alt="{{ active.title[lang] }}" loading="lazy"><figcaption>{% if active.id == 'remote-sensing' %}<a href="https://doi.org/10.5194/amt-14-1655-2021" target="_blank" rel="noopener noreferrer">Zhang et al., Atmospheric Measurement Techniques (2021), Fig. 3 · CC BY 4.0</a>{% elsif active.id == 'land-atmosphere' %}<a href="https://doi.org/10.1016/j.atmosenv.2021.118775" target="_blank" rel="noopener noreferrer">Wang et al., Atmospheric Environment (2021), Fig. 3</a>{% else %}<a href="https://doi.org/10.1016/j.uclim.2024.102017" target="_blank" rel="noopener noreferrer">Xian et al., Urban Climate (2024), Fig. 1</a>{% endif %}</figcaption></figure></details>
+  </div>
+</div></section>

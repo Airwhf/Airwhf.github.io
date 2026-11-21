@@ -1,0 +1,12 @@
+{% assign area = include.area %}
+<div class="home-research-card-slot" data-research-card-id="{{ area.id }}">
+  <article class="home-research-question-card">
+    <a class="research-image-frame" href="{{ prefix | append: '/research/' | relative_url }}?area={{ area.id }}" tabindex="-1" aria-hidden="true">
+      <img class="research-image" src="{{ area.card_image | default: area.image | relative_url }}" alt="{{ area.card_image_alt[lang] | escape }}" loading="lazy" width="1280" height="720">
+    </a>
+    <div class="home-research-card-copy">
+      <div class="home-research-title-zone"><h3><a href="{{ prefix | append: '/research/' | relative_url }}?area={{ area.id }}">{{ area.title[lang] }}</a></h3></div>
+      <ul class="home-research-theme-directory">{% for topic in area.topics[lang] %}<li>{{ topic }}</li>{% endfor %}</ul>
+    </div>
+  </article>
+</div>

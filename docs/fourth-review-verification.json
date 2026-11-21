@@ -1,0 +1,116 @@
+{
+  "layouts": [
+    {
+      "path": "/",
+      "width": 1440
+    },
+    {
+      "path": "/",
+      "width": 1283
+    },
+    {
+      "path": "/",
+      "width": 1024
+    },
+    {
+      "path": "/",
+      "width": 768
+    },
+    {
+      "path": "/",
+      "width": 640
+    },
+    {
+      "path": "/",
+      "width": 390
+    },
+    {
+      "path": "/",
+      "width": 360
+    },
+    {
+      "path": "/",
+      "width": 320
+    },
+    {
+      "path": "/news/",
+      "width": 1283
+    },
+    {
+      "path": "/news/",
+      "width": 320
+    },
+    {
+      "path": "/research/?area=land-atmosphere",
+      "width": 1283
+    },
+    {
+      "path": "/research/?area=land-atmosphere",
+      "width": 320
+    },
+    {
+      "path": "/en/",
+      "width": 1440
+    },
+    {
+      "path": "/en/",
+      "width": 1283
+    },
+    {
+      "path": "/en/",
+      "width": 1024
+    },
+    {
+      "path": "/en/",
+      "width": 768
+    },
+    {
+      "path": "/en/",
+      "width": 640
+    },
+    {
+      "path": "/en/",
+      "width": 390
+    },
+    {
+      "path": "/en/",
+      "width": 360
+    },
+    {
+      "path": "/en/",
+      "width": 320
+    },
+    {
+      "path": "/en/news/",
+      "width": 1283
+    },
+    {
+      "path": "/en/news/",
+      "width": 320
+    },
+    {
+      "path": "/en/research/?area=land-atmosphere",
+      "width": 1283
+    },
+    {
+      "path": "/en/research/?area=land-atmosphere",
+      "width": 320
+    }
+  ],
+  "fontEvidence": [
+    {
+      "familyName": "Ma Shan Zheng",
+      "postScriptName": "MaShanZheng-Regular",
+      "isCustomFont": true,
+      "glyphCount": 9
+    }
+  ],
+  "checks": [
+    "Research areas immediately follow the hero; three generated images remain separate from source figures.",
+    "Chinese slogan uses the locally served custom brush font; no external font requests.",
+    "English publication first-author names match the source records on both home and news pages.",
+    "Image-only 16:9 carousel keeps the whole image with contain; all slides, arrows and keyboard navigation work.",
+    "Direction disclosure, source-figure links and four full-width selected papers remain intact."
+  ],
+  "errors": []
+}

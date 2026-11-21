@@ -1,0 +1,357 @@
+{
+  "date": "2026-11-21",
+  "layouts": [
+    {
+      "path": "/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 0
+    },
+    {
+      "path": "/join/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 0
+    },
+    {
+      "path": "/research/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 0
+    },
+    {
+      "path": "/outputs/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 4
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 5
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 6
+    },
+    {
+      "path": "/en/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 0
+    },
+    {
+      "path": "/en/join/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 0
+    },
+    {
+      "path": "/en/research/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 0
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 4
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 5
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 1283,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 6
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 0
+    },
+    {
+      "path": "/join/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 0
+    },
+    {
+      "path": "/research/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 0
+    },
+    {
+      "path": "/outputs/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 4
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 5
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 6
+    },
+    {
+      "path": "/en/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 0
+    },
+    {
+      "path": "/en/join/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 0
+    },
+    {
+      "path": "/en/research/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 0
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 4
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 5
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 6
+    },
+    {
+      "path": "/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 0
+    },
+    {
+      "path": "/join/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 0
+    },
+    {
+      "path": "/research/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 0
+    },
+    {
+      "path": "/outputs/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 4
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 5
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "联系我们",
+      "teamTags": 6
+    },
+    {
+      "path": "/en/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 0
+    },
+    {
+      "path": "/en/join/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 0
+    },
+    {
+      "path": "/en/research/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 0
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 4
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 5
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "nav": "Contact",
+      "teamTags": 6
+    }
+  ],
+  "interactions": [
+    "Six team papers match the confirmed first/corresponding-author rule; nine other papers remain unmarked",
+    " team, featured and direction filter combinations; positive and negative labels in list/detail",
+    " three research directions have distinct colors",
+    " contact menu, services and email enquiry",
+    "/en team, featured and direction filter combinations; positive and negative labels in list/detail",
+    "/en three research directions have distinct colors",
+    "/en contact menu, services and email enquiry",
+    "Longer contact navigation fits above the desktop-menu breakpoint"
+  ],
+  "contrast": [
+    {
+      "area": "modeling",
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(102, 82, 148)",
+      "ratio": 6.56
+    },
+    {
+      "area": "air-quality",
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(160, 74, 18)",
+      "ratio": 6.03
+    },
+    {
+      "area": "ecosystem-climate",
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(82, 111, 50)",
+      "ratio": 5.71
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "all_topic_color_contrasts": [
+    {
+      "area": "remote-sensing",
+      "background": "#1b65aa",
+      "foreground": "#ffffff",
+      "ratio": 6.02
+    },
+    {
+      "area": "air-quality",
+      "background": "#a04a12",
+      "foreground": "#ffffff",
+      "ratio": 6.03
+    },
+    {
+      "area": "land-atmosphere",
+      "background": "#08756e",
+      "foreground": "#ffffff",
+      "ratio": 5.56
+    },
+    {
+      "area": "ecosystem-climate",
+      "background": "#526f32",
+      "foreground": "#ffffff",
+      "ratio": 5.71
+    },
+    {
+      "area": "modeling",
+      "background": "#665294",
+      "foreground": "#ffffff",
+      "ratio": 6.56
+    }
+  ]
+}

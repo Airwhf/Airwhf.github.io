@@ -1,0 +1,90 @@
+{
+  "checks": [
+    "Legacy single direction is preselected",
+    "At least one tag required by form",
+    "All selected directions persist as a unique array",
+    "Reload preserves multiple checked tags",
+    "News manager reads every linked tag",
+    "Public search dataset contains all directions without duplicating paper",
+    "Public list shows all tags zh",
+    "Paper matches each selected direction zh",
+    "Expanded card keeps all tags zh",
+    "Public news tags synchronize zh",
+    "Member page uses multiple tags zh",
+    "Related research shows paper in both selected active directions zh",
+    "Topic counts include overlap without duplicating total papers zh",
+    "Public list shows all tags /en",
+    "Paper matches each selected direction /en",
+    "Expanded card keeps all tags /en",
+    "Public news tags synchronize /en",
+    "Member page uses multiple tags /en",
+    "Related research shows paper in both selected active directions /en",
+    "Topic counts include overlap without duplicating total papers /en",
+    "Removing tags keeps one valid direction",
+    "Removed tags disappear from news",
+    "Real repository records and revisions remain unchanged"
+  ],
+  "layouts": [
+    {
+      "path": "/admin/?paper=2024-pub-MEIAT-CMAQ",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "path": "/admin/news/",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "path": "/outputs/?view=all",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "path": "/news/",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "path": "/admin/?paper=2024-pub-MEIAT-CMAQ",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "path": "/admin/news/",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "path": "/outputs/?view=all",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "path": "/news/",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "path": "/admin/?paper=2024-pub-MEIAT-CMAQ",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "path": "/admin/news/",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "path": "/outputs/?view=all",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "path": "/news/",
+      "width": 320,
+      "scroll": 320
+    }
+  ],
+  "errors": []
+}

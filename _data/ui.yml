@@ -1,0 +1,129 @@
+---
+zh:
+  navigation:
+  - id: home
+    label: 首页
+  - id: research
+    label: 研究
+  - id: outputs
+    label: 成果
+  - id: team
+    label: 团队
+  - id: news
+    label: 新闻
+  - id: join
+    label: 联系我们
+  - id: resources
+    hidden: true
+    label: 资料库
+  research_title: 研究方向
+  research_more: 查看研究
+  explore: 了解更多
+  highlights: 研究图选
+  team_title: 研究团队
+  team_more: 查看团队
+  team_intro: 从遥感观测到区域模拟，连接不同尺度的大气环境问题。
+  pi: 课题组负责人
+  contact: 联系方式
+  links: 相关链接
+  publications: 论文选录
+  all_papers: 已收录论文
+  featured: 精选论文
+  all: 全部论文
+  stats: 论文统计
+  projects: 项目选录
+  software: 开源工具
+  classic: 按论文检索
+  knowledge: 按方向探索
+  search: 搜索
+  search_label: 搜索论文标题、作者或期刊
+  details: 查看详细信息
+  latest: 最新
+  oldest: 最早
+  year: 年份
+  direction: 研究方向
+  any: 全部
+  only_featured: 仅精选
+  team_paper: 团队文章
+  only_team: 仅团队文章
+  results: 项结果
+  news_title: 新闻动态
+  news_more: 查看动态
+  read: 阅读原文
+  source: 来源
+  home_cta: 探索研究
+  join_cta: 联系我们
+  profile: 个人介绍
+  papers_more: 查看成果
+  empty_papers: 相关论文整理中。
+  footer_credit: 页面设计参考 ACEM。
+  no_students: 成员信息将陆续更新。
+  years_note: 按已收录文献年份统计
+  resources_title: 开放资源
+  outputs_title: 科研成果
+  outputs_intro: 论文、项目与开源工具
+  news_intro: 论文发表与学术进展。
+en:
+  navigation:
+  - id: home
+    label: Home
+  - id: research
+    label: Research
+  - id: outputs
+    label: Outputs
+  - id: team
+    label: Team
+  - id: news
+    label: News
+  - id: join
+    label: Contact
+  - id: resources
+    hidden: true
+    label: Resources
+  research_title: Research areas
+  research_more: View research
+  explore: Explore
+  highlights: Research in figures
+  team_title: Our team
+  team_more: Meet the team
+  team_intro: Connecting atmospheric observations and regional modeling across scales.
+  pi: Group leader
+  contact: Contact
+  links: Links
+  publications: Selected publications
+  all_papers: Listed publications
+  featured: Featured papers
+  all: All papers
+  stats: Publication statistics
+  projects: Selected projects
+  software: Open-source tools
+  classic: Browse publications
+  knowledge: Explore by topic
+  search: Search
+  search_label: Search titles, authors, or journals
+  details: View details
+  latest: Newest
+  oldest: Oldest
+  year: Year
+  direction: Research area
+  any: All
+  only_featured: Featured only
+  team_paper: Team paper
+  only_team: Team papers only
+  results: results
+  news_title: News and updates
+  news_more: All updates
+  read: Read source
+  source: Source
+  home_cta: Explore research
+  join_cta: Contact us
+  profile: Profile
+  papers_more: View outputs
+  empty_papers: Related publications will be added here.
+  footer_credit: 'Design reference: ACEM.'
+  no_students: Further member information will be added here.
+  years_note: Counts reflect the publications listed on this website
+  resources_title: Open resources
+  outputs_title: Research outputs
+  outputs_intro: Publications, projects, and open-source tools
+  news_intro: Publications and research updates.

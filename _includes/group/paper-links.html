@@ -1,0 +1,7 @@
+<div class="tag-list">
+  {% for link in include.paper.links %}
+  {% assign label = link[0] %}{% if label == 'Unsplash' %}{% assign label = ui.read %}{% endif %}
+  {% assign href = link[1] %}{% unless href contains '://' %}{% assign href = href | relative_url %}{% endunless %}
+  <a class="tag tag-link" href="{{ href }}" target="_blank" rel="noopener noreferrer">{{ label }}</a>
+  {% endfor %}
+</div>

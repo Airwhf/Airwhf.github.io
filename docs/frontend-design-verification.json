@@ -1,0 +1,442 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/research/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/outputs/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/team/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/news/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/join/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/resources/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/research/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/team/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/news/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/join/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/resources/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/research/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/outputs/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/team/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/news/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/join/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/resources/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/research/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/team/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/news/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/join/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/resources/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/research/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/outputs/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/team/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/news/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/join/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/resources/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/research/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/team/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/news/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/join/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/resources/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/research/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/outputs/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/team/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/news/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/join/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/resources/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/team/wang-haofan/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/research/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/team/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/news/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/join/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/resources/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/en/team/wang-haofan/",
+      "width": 320,
+      "status": 200
+    }
+  ],
+  "interactions": [
+    "mobile menu and Escape",
+    "mobile research expansion",
+    "language switch",
+    "desktop research toggle and Escape",
+    "figure carousel controls",
+    "research tabs and associated papers",
+    "research keyboard navigation and retained focus",
+    "all 15 papers and pagination",
+    "Chinese name search and empty result",
+    "area filter and detailed paper",
+    "statistics, three projects, and software tabs",
+    "topic exploration",
+    "publication keyboard tabs and retained focus",
+    "news filters",
+    "member profile and retained-path language switch",
+    "six publication PDFs"
+  ],
+  "errors": [],
+  "failedResponses": [],
+  "externalRequests": [],
+  "completed_on": "2026-11-21",
+  "browser": "Microsoft Edge via Playwright, local preview",
+  "extra_checks": {
+    "checks": [
+      "five extra screenshots",
+      "320px English menu without overflow",
+      "Escape restores menu focus",
+      "skip link focuses main",
+      "only active carousel links focusable"
+    ],
+    "contrast": {
+      "body": 13.095447083642707,
+      "muted": 5.898101089876947,
+      "link": 5.723891380913193,
+      "footer": 8.109621991060425
+    }
+  },
+  "link_checks": [
+    {
+      "baseurl": "",
+      "unique_local_paths": 53,
+      "broken_links": 0,
+      "skills_excluded": true,
+      "papers": 15
+    },
+    {
+      "baseurl": "/group",
+      "unique_local_paths": 53,
+      "broken_links": 0,
+      "skills_excluded": true,
+      "papers": 15
+    }
+  ],
+  "css": {
+    "previous_uncompressed_bytes": 1003256,
+    "current_uncompressed_bytes": 35203,
+    "reduction_percent": 96.5,
+    "current_stylesheets": 1,
+    "previous_stylesheets": 8
+  },
+  "builds": {
+    "strict_front_matter_and_safe": true,
+    "javascript_syntax": true,
+    "git_diff_check": true
+  },
+  "snapshots": [
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/frontend-home.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/frontend-mobile.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/frontend-team.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/frontend-outputs.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/frontend-research.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/frontend-english.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/frontend-join.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/frontend-resources.png",
+    "/Users/haofanwang/.codex/visualizations/2026/11/20/01a1f96b-dca8-70d0-b976-2f3bdb8ed21e/frontend-news.png"
+  ],
+  "publication": "Local changes only; not committed, pushed, or deployed."
+}

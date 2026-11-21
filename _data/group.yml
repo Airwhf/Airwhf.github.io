@@ -1,0 +1,44 @@
+---
+name: 大气遥感与化学模拟课题组
+short_name: 大气遥感与化学模拟
+english_name: Atmospheric Remote Sensing and Chemical Modeling Group
+university: 成都信息工程大学
+school: 资源环境学院
+university_en: Chengdu University of Information Technology
+school_en: College of Resources and Environment
+university_url: https://www.cuit.edu.cn/
+school_url: https://hjgcx.cuit.edu.cn/
+location: 中国 · 成都
+email: wanghaofan@cuit.edu.cn
+updated_at: '2026-11-21'
+pi_email: zhangyang@cuit.edu.cn
+github_url: https://github.com/Airwhf
+scholar_url: https://scholar.google.com/citations?user=99ajl_kAAAAJ
+hero_image: "/assets/group/images/remote-sensing-chemistry-hero.webp"
+hero_image_alt:
+  zh: 卫星遥感观测与城市上空的化学传输模式网格、污染羽流相结合的概念插图
+  en: Concept illustration linking satellite observations with a chemical transport
+    model grid and an urban pollution plume
+hero_title:
+  zh: 以星察气，向净而行
+  en: Observing from space, working toward cleaner air
+intro:
+  zh: 依托成都信息工程大学资源环境学院，开展大气气溶胶遥感反演、污染溯源，以及城市气象与环境研究。
+  en: Based at the College of Resources and Environment, Chengdu University of Information
+    Technology, we combine satellite observations and atmospheric modeling to study
+    air quality and urban environments.
+research_intro:
+  zh: 聚焦遥感反演、污染溯源与城市环境。
+  en: Remote sensing, pollution sources, and urban environments.
+english_label: Atmospheric Remote Sensing and Chemical Modeling
+acronym: ARSCM
+logo: "/assets/images/badges/CUIT_blue.png"
+hero_topics:
+  zh:
+  - 大气气溶胶遥感反演
+  - 大气污染溯源与成因解析
+  - 城市气象与城市环境
+  en:
+  - Aerosol remote sensing and retrieval
+  - Air pollution source attribution and processes
+  - Urban meteorology and environments

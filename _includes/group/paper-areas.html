@@ -1,0 +1,1 @@
+{% assign paper_area_ids = include.meta.areas %}{% unless paper_area_ids %}{% assign paper_area_ids = '' | split: ',' %}{% if include.meta.area %}{% assign paper_area_ids = paper_area_ids | push: include.meta.area %}{% endif %}{% endunless %}

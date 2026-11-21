@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="{{ page.locale | default: 'zh' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="ACEM reference website reproduction. Atmospheric Chemistry and Earth System Modeling Group.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="{{ '/assets/reference/media/ce62ec0965deb2b8.ico' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/reference/css/509374ebd7cca1ba.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/reference/css/07640c6dfa44e60b.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/reference/css/db0c4affaa3c5bbe.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/reference/css/230bec3ad5cdfaa7.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/reference/css/3a76e7cdfb94df77.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/reference/css/30ebdc5030c71ecf.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/reference/css/4765232d8a882309.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/reference/replica.css' | relative_url }}">
+  <script src="{{ '/assets/reference/replica.js' | relative_url }}" defer></script>
+</head>
+<body class="__variable_d8ebd1 __variable_9f0762 __variable_987bfa antialiased" data-reference-route="{{ page.reference_route | default: 'home' }}" data-language="{{ page.locale | default: 'zh' }}" data-baseurl="{{ site.baseurl }}">
+  <div class="site-shell theme-academic-minimal layout-fullWidth lang-{{ page.locale | default: 'zh' }}">
+    {% assign reference_header = 'reference/header-' | append: page.locale | append: '.html' %}
+    {% include {{ reference_header }} %}
+    <main>{{ content }}</main>
+    {% assign reference_footer = 'reference/footer-' | append: page.locale | append: '.html' %}
+    {% include {{ reference_footer }} %}
+  </div>
+</body>
+</html>

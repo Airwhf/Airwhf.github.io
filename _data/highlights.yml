@@ -1,0 +1,20 @@
+# Independent 16:9 image carousel. Replace images with user-supplied PPT exports.
+# The current entries are existing publication figures, displayed without cropping.
+- id: aerosol-retrieval
+  image: /assets/group/images/aerosol-retrieval.webp
+  alt:
+    zh: Zhang 等，AMT（2021），图 3：气溶胶遥感验证站点
+    en: Zhang et al., AMT (2021), Fig. 3, aerosol retrieval validation sites
+  source: https://doi.org/10.5194/amt-14-1655-2021
+- id: ozone-source-attribution
+  image: /assets/group/images/ozone-domain.webp
+  alt:
+    zh: Xian 等，Urban Climate（2024），图 1：臭氧溯源研究区域
+    en: Xian et al., Urban Climate (2024), Fig. 1, ozone source-apportionment study domain
+  source: https://doi.org/10.1016/j.uclim.2024.102017
+- id: urban-land-cover
+  image: /assets/group/images/urban-land-cover.webp
+  alt:
+    zh: Wang 等，Atmospheric Environment（2021），图 3：城市下垫面分类
+    en: Wang et al., Atmospheric Environment (2021), Fig. 3, urban land-cover categories
+  source: https://doi.org/10.1016/j.atmosenv.2021.118775

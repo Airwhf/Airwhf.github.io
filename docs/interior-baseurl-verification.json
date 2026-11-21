@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-21",
+  "baseurl": "/group",
+  "locales": [
+    "zh",
+    "en"
+  ],
+  "passed": true,
+  "checks": [
+    "topic links and filter",
+    "dynamic paper details and PDF paths",
+    "research query and navigation",
+    "resource PDFs",
+    "private folders excluded"
+  ],
+  "errors": []
+}

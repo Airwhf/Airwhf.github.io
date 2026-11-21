@@ -1,0 +1,41 @@
+{
+  "checks": [
+    "Real DOI imports original title, ordered authors, journal and full online date",
+    "News date follows imported publication date",
+    "Import does not guess corresponding authors",
+    "Manual title, date and author flags are preserved",
+    "Import preserves PDF, direction and team selection",
+    "Explicit replacement adopts lookup title, authors and date",
+    "Failed lookup preserves current form and restores controls",
+    "Real partial date stays blank instead of using today or inventing day",
+    "Save is disabled while lookup is pending",
+    "Switching papers cancels stale lookup result",
+    "DOI lookup does not write real publication records",
+    "Lookup requires valid local session",
+    "Arbitrary URLs are rejected before network lookup",
+    "Imported metadata saves with PDF, topic, team tag and news in isolated fixture"
+  ],
+  "layouts": [
+    {
+      "width": 1283,
+      "scroll": 1283,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

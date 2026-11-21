@@ -1,0 +1,7 @@
+<header class="inner-page-heading">
+  <div class="section-inner">
+    <h1>{{ include.title }}</h1>
+    {% if lang == 'zh' and include.key %}<p class="inner-page-english" lang="en">{{ site.data.ui.en[include.key] }}</p>{% endif %}
+    {% if include.description %}<p class="inner-page-description">{{ include.description }}</p>{% endif %}
+  </div>
+</header>

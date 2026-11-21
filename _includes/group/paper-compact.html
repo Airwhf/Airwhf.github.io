@@ -1,0 +1,10 @@
+{% assign paper = include.paper %}{% assign paper_url = paper.links.DOI | default: paper.links.Unsplash %}
+<article class="publication-compact-row">
+  <time>{{ paper.pub_date }}</time>
+  <div>
+    <h3><a href="{{ paper_url }}" target="_blank" rel="noopener noreferrer">{{ paper.title | strip_html | escape }}</a></h3>
+    <p>{% include group/paper-authors.html paper=paper person=include.highlight_author %} · <em>{{ paper.pub }}</em></p>
+    {% if include.show_links %}{% include group/paper-links.html paper=paper %}{% endif %}
+  </div>
+  {% unless include.hide_badge %}{% include group/paper-labels.html paper=paper %}{% endunless %}
+</article>

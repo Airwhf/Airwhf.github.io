@@ -1,0 +1,10 @@
+# 复制此条目到 _data/publication_meta.yml，键名与论文文件名（去掉 .md）一致。
+2026-your-paper-slug:
+  # 至少一个，可同时选择多个方向。
+  areas:
+    - remote-sensing
+    - air-quality
+  # 王浩帆或张洋为第一作者或通讯作者时填 true；否则填 false。
+  team_paper: false
+  # 可选，仅用于中文检索，不会替代原文题名：
+  # title_zh: "论文的中文检索名称"

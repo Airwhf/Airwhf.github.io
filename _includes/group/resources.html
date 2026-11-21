@@ -1,0 +1,6 @@
+{% include group/intro.html title=ui.resources_title key='resources_title' %}
+<section class="interior-content resources-content"><div class="section-inner">
+  <nav class="resource-jump-nav" aria-label="{{ ui.resources_title }}"><a href="#open-source">{{ ui.software }}</a><a href="#publication-pdfs">{% if lang == 'zh' %}论文全文{% else %}Publication PDFs{% endif %}</a></nav>
+  <section id="open-source" class="resource-tool-section"><h2 class="resource-section-title">{{ ui.software }}</h2>{% include group/software.html %}</section>
+  <section id="publication-pdfs" class="resource-pdf-section"><div class="interior-section-heading"><h2>{% if lang == 'zh' %}论文全文{% else %}Publication PDFs{% endif %}</h2><span>PDF</span></div><div class="publication-compact-list">{% for paper in papers %}{% if paper.links.PDF %}<article class="publication-compact-row resource-pdf-row"><time>{{ paper.pub_date }}</time><div><h3><a href="{{ paper.links.PDF | relative_url }}" target="_blank" rel="noopener noreferrer">{{ paper.title | strip_html | escape }}</a></h3><p>{{ paper.pub }}</p></div><a class="pdf-download" href="{{ paper.links.PDF | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="PDF: {{ paper.title | strip_html | escape }}">{% if lang == 'zh' %}查看 PDF{% else %}View PDF{% endif %}</a></article>{% endif %}{% endfor %}</div></section>
+</div></section>

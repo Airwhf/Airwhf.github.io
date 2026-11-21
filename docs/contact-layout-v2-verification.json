@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-21",
+  "layouts": [
+    {
+      "width": 1283,
+      "prefix": "",
+      "overflow": false,
+      "height": 1533,
+      "people": 2,
+      "focus": 3,
+      "support": 2,
+      "emails": [
+        "mailto:zhangyang@cuit.edu.cn",
+        "mailto:wanghaofan@cuit.edu.cn"
+      ]
+    },
+    {
+      "width": 1283,
+      "prefix": "/en",
+      "overflow": false,
+      "height": 1610,
+      "people": 2,
+      "focus": 3,
+      "support": 2,
+      "emails": [
+        "mailto:zhangyang@cuit.edu.cn",
+        "mailto:wanghaofan@cuit.edu.cn"
+      ]
+    },
+    {
+      "width": 1024,
+      "prefix": "",
+      "overflow": false,
+      "height": 1607,
+      "people": 2,
+      "focus": 3,
+      "support": 2,
+      "emails": [
+        "mailto:zhangyang@cuit.edu.cn",
+        "mailto:wanghaofan@cuit.edu.cn"
+      ]
+    },
+    {
+      "width": 1024,
+      "prefix": "/en",
+      "overflow": false,
+      "height": 1743,
+      "people": 2,
+      "focus": 3,
+      "support": 2,
+      "emails": [
+        "mailto:zhangyang@cuit.edu.cn",
+        "mailto:wanghaofan@cuit.edu.cn"
+      ]
+    },
+    {
+      "width": 768,
+      "prefix": "",
+      "overflow": false,
+      "height": 1597,
+      "people": 2,
+      "focus": 3,
+      "support": 2,
+      "emails": [
+        "mailto:zhangyang@cuit.edu.cn",
+        "mailto:wanghaofan@cuit.edu.cn"
+      ]
+    },
+    {
+      "width": 768,
+      "prefix": "/en",
+      "overflow": false,
+      "height": 1785,
+      "people": 2,
+      "focus": 3,
+      "support": 2,
+      "emails": [
+        "mailto:zhangyang@cuit.edu.cn",
+        "mailto:wanghaofan@cuit.edu.cn"
+      ]
+    },
+    {
+      "width": 390,
+      "prefix": "",
+      "overflow": false,
+      "height": 2506,
+      "people": 2,
+      "focus": 3,
+      "support": 2,
+      "emails": [
+        "mailto:zhangyang@cuit.edu.cn",
+        "mailto:wanghaofan@cuit.edu.cn"
+      ]
+    },
+    {
+      "width": 390,
+      "prefix": "/en",
+      "overflow": false,
+      "height": 2768,
+      "people": 2,
+      "focus": 3,
+      "support": 2,
+      "emails": [
+        "mailto:zhangyang@cuit.edu.cn",
+        "mailto:wanghaofan@cuit.edu.cn"
+      ]
+    },
+    {
+      "width": 320,
+      "prefix": "",
+      "overflow": false,
+      "height": 2605,
+      "people": 2,
+      "focus": 3,
+      "support": 2,
+      "emails": [
+        "mailto:zhangyang@cuit.edu.cn",
+        "mailto:wanghaofan@cuit.edu.cn"
+      ]
+    },
+    {
+      "width": 320,
+      "prefix": "/en",
+      "overflow": false,
+      "height": 3120,
+      "people": 2,
+      "focus": 3,
+      "support": 2,
+      "emails": [
+        "mailto:zhangyang@cuit.edu.cn",
+        "mailto:wanghaofan@cuit.edu.cn"
+      ]
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "smoke_routes": 4
+}

@@ -8,3 +8,10 @@ vendor/
 Gemfile.lock
 
 .DS_Store
+
+# Local publication manager: credentials, backups, locks and generated previews
+.local/
+
+# Legacy personal records and local management page are not public source
+/accounts/
+/management.html

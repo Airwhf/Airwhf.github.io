@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>新闻管理 · ARSCM</title><link rel="stylesheet" href="/admin/assets/manager.css"><script src="/admin/assets/auth.js" defer></script><script src="/admin/assets/news.js" defer></script></head>
+<body>
+<header class="manager-header"><div class="manager-identity"><a class="manager-brand" href="/admin/">ARSCM</a><nav class="manager-nav" aria-label="内容管理"><a href="/admin/">论文管理</a><a href="/admin/news/" aria-current="page">新闻管理</a></nav></div><div class="manager-header-actions"><span id="preview-status" role="status">连接中</span><button id="rebuild" class="plain-button" type="button">更新预览</button><a id="site-link" href="/news/" target="_blank" rel="noopener">查看新闻</a><a href="/admin/security/">修改密码</a><button id="logout" class="plain-button" type="button">退出</button></div></header>
+<main class="manager-layout">
+<aside class="library"><div class="library-heading"><h1>新闻 <span id="news-count"></span></h1><button class="primary small" id="new-news" type="button">新增新闻</button></div><label class="search-label" for="news-search">查找新闻</label><input id="news-search" type="search" placeholder="标题、期刊或类别"><label class="search-label" for="news-filter">展示状态</label><select id="news-filter"><option value="all">全部条目</option><option value="visible">网站展示中</option><option value="hidden">未展示</option></select><p id="list-status" role="status" class="muted"></p><div id="news-list" class="paper-list"></div></aside>
+<section class="editor" aria-labelledby="editor-title">
+<div class="editor-heading"><div><h2 id="editor-title">新增新闻</h2><p>管理团队论文的发表动态，以及获奖、活动等新闻。</p></div><span id="editing-state" class="editing-state">新记录</span></div>
+<div id="notice" class="notice" role="status" hidden></div><div id="error" class="error" role="alert" tabindex="-1" hidden></div>
+<form id="news-form">
+<fieldset><legend>新闻内容</legend><label for="kind">新闻类型</label><select id="kind"><option value="publication">论文发表</option><option value="update">其他动态</option></select>
+<div id="publication-fields" class="news-fields">
+<label for="paper_id">关联团队文章</label><select id="paper_id" required><option value="">请选择已保存的团队文章</option></select><p class="field-hint">标题、第一作者、期刊与标签自动关联论文，新闻日期采用文章 online 日期。</p>
+<div class="linked-paper" id="linked-paper" hidden><h3 id="linked-title"></h3><p id="linked-authors"></p><p id="linked-journal"></p><div id="linked-labels" class="news-manager-labels"></div><dl><dt>Online 日期</dt><dd id="linked-date"></dd></dl><a id="edit-paper" href="/admin/">编辑论文信息</a></div><p id="paper-warning" class="doi-error" role="status" hidden></p>
+</div>
+<div id="update-fields" class="news-fields" hidden>
+<label for="title">新闻标题</label><textarea id="title" rows="2" maxlength="1000" placeholder="例如：某某获得……奖项"></textarea>
+<div class="form-grid"><div><label for="date">新闻日期</label><input id="date" type="date" min="1900-01-01" max="2200-12-31"></div><div><label for="category_key">类别</label><select id="category_key"><option value="award">获奖荣誉</option><option value="event">学术活动</option><option value="update">团队动态</option></select></div></div>
+<label for="body">补充内容 <span class="optional">选填</span></label><textarea id="body" rows="4" maxlength="3000" placeholder="简要说明这条动态"></textarea><label for="href">原文链接 <span class="optional">选填</span></label><input id="href" type="url" maxlength="2000" placeholder="https://…">
+</div></fieldset>
+<fieldset><legend>展示设置</legend><div class="switch-options"><label class="check-option"><input id="published" type="checkbox" checked><span><strong>在网站展示</strong><small>取消勾选即可隐藏，记录仍保留在管理页。</small></span></label><label class="check-option"><input id="featured" type="checkbox" checked><span><strong>进入首页动态</strong><small>首页按日期展示最新三条；其余可在新闻页查看。</small></span></label></div><p id="visibility-status" class="field-hint visibility-hint" role="status"></p></fieldset>
+<div class="save-bar"><div><strong id="save-state">准备保存</strong><small>保存到本地仓库，公开网站仍通过原有流程发布。</small></div><button id="save" class="primary" type="submit" disabled>保存新闻</button></div>
+</form>
+<details id="build-error" class="build-error" hidden><summary>预览生成失败，查看详情</summary><pre id="build-log"></pre></details>
+</section></main>
+<dialog id="discard-dialog"><h2>有尚未保存的修改</h2><p>切换条目会放弃当前填写的内容。</p><div class="dialog-actions"><button id="keep-editing" type="button">继续编辑</button><button id="discard-changes" class="primary" type="button">放弃修改并切换</button></div></dialog>
+</body></html>

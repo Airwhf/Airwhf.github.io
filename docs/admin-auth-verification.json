@@ -1,0 +1,68 @@
+{
+  "checks": [
+    "Unauthenticated read/write APIs reject requests",
+    "Admin pages require login",
+    "Cross-origin login rejected",
+    "Originless login rejected",
+    "Wrong password cannot open admin",
+    "Login returns to the requested news manager",
+    "Session cookie is HttpOnly, host-only, SameSite Strict",
+    "Authenticated session receives a CSRF token",
+    "Authenticated writes still require CSRF",
+    "Authenticated cross-origin writes rejected",
+    "Authenticated news save succeeds",
+    "Password change removes initial credential and invalidates all sessions",
+    "Old password fails after change",
+    "Login redirect cannot leave admin origin",
+    "Expired session preserves unsaved form contents",
+    "Logged-out cookie cannot be replayed",
+    "Re-login in another tab allows save without losing edits or stale-CSRF failure",
+    "Logout button clears access",
+    "Both languages: only the profile owner is bold; desktop/mobile resource nav absent",
+    "Author emphasis is scoped to member pages",
+    "HTTP password attempts are rate limited"
+  ],
+  "layouts": [
+    {
+      "view": "login",
+      "width": 1283,
+      "scroll": 1283
+    },
+    {
+      "view": "manager",
+      "width": 1283,
+      "scroll": 1283
+    },
+    {
+      "view": "login",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "view": "manager",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "view": "login",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "view": "manager",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "view": "login",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "view": "manager",
+      "width": 320,
+      "scroll": 320
+    }
+  ],
+  "errors": []
+}

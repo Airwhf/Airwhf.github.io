@@ -1,0 +1,30 @@
+{% include group/intro.html title=ui.outputs_title key='outputs_title' %}
+{% assign active_view = page.view_index | default: 0 %}
+<div class="outputs-workspace">
+{% if page.explore %}
+  <section class="interior-content"><div class="section-inner"><div class="interior-section-heading"><h2>{{ ui.knowledge }}</h2><a class="text-link" href="{{ prefix | append: '/outputs/' | relative_url }}?view=all">{{ ui.classic }}</a></div><div class="output-topic-grid">{% for area in site.data.research %}{% assign count = 0 %}{% for paper in papers %}{% assign meta = site.data.publication_meta[paper.slug] %}{% include group/paper-areas.html meta=meta %}{% if paper_area_ids contains area.id %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}<a class="output-topic-link" data-area="{{ area.id }}" href="{{ prefix | append: '/outputs/' | relative_url }}?view=all&amp;area={{ area.id }}"><span>{{ area.title[lang] }}</span><span>{{ count }} {% if lang == 'zh' %}篇论文{% else %}papers{% endif %}</span></a>{% endfor %}</div></div></section>
+{% else %}
+  {% include group/output-tabs.html %}
+  <section class="interior-content outputs-content"><div class="section-inner" role="tabpanel">
+  {% if active_view == 0 or active_view == 1 %}
+    {% assign shown_papers = featured_papers %}{% if active_view == 1 %}{% assign shown_papers = papers %}{% endif %}
+    <div class="publication-search-panel">
+      <form class="outputs-classic-search" role="search"><input class="outputs-classic-search-input" type="search" placeholder="{{ ui.search_label }}" aria-label="{{ ui.search_label }}"><button class="outputs-classic-search-button" type="submit">{{ ui.search }}</button></form>
+      <div class="output-filter-space">
+        <label class="public-filter-item"><span class="public-filter-label">{% if lang == 'zh' %}排序{% else %}Sort{% endif %}</span><select class="public-filter-select"><option value="newest">{{ ui.latest }}</option><option value="oldest">{{ ui.oldest }}</option></select></label>
+        <label class="public-filter-item"><span class="public-filter-label">{{ ui.year }}</span><select class="public-filter-select"><option value="All">{{ ui.any }}</option>{% assign years = papers | group_by: 'pub_date' %}{% for year in years %}<option value="{{ year.name }}">{{ year.name }}</option>{% endfor %}</select></label>
+        <label class="public-filter-item filter-direction"><span class="public-filter-label">{{ ui.direction }}</span><select class="public-filter-select"><option value="All">{{ ui.any }}</option>{% for area in site.data.research %}<option value="{{ area.id }}">{{ area.label[lang] }}</option>{% endfor %}</select></label>
+        {% if active_view == 1 %}<label class="public-filter-toggle"><input type="checkbox" data-filter="featured"><span>{{ ui.only_featured }}</span></label>{% endif %}
+      </div>
+    </div>
+    <div class="publication-view-toolbar"><span role="status" aria-live="polite">{{ shown_papers.size }} {{ ui.results }}</span><div><a class="output-topic-browse" href="{{ prefix | append: '/outputs/' | relative_url }}?mode=explore">{{ ui.knowledge }}</a><button class="publication-detail-toggle" type="button" aria-pressed="false">{{ ui.details }}<span>+</span></button></div></div>
+    <div class="publication-compact-list">{% for paper in shown_papers limit:10 %}{% include group/paper-compact.html paper=paper %}{% endfor %}</div>
+    {% if shown_papers.size > 10 %}<div class="public-pagination"><button type="button" disabled aria-label="{% if lang == 'zh' %}上一页{% else %}Previous page{% endif %}">←</button><span>{% if lang == 'zh' %}第 1 页，共 2 页{% else %}Page 1 of 2{% endif %}</span><button type="button" aria-label="{% if lang == 'zh' %}下一页{% else %}Next page{% endif %}">→</button></div>{% endif %}
+  {% elsif active_view == 2 %}
+    <div class="output-statistics"><div><h2>{{ ui.stats }}</h2><p>{{ ui.years_note }}</p><p class="publication-total"><strong>{{ papers.size }}</strong> {{ ui.all_papers }}</p></div>{% assign years = papers | group_by: 'pub_date' %}<div class="group-chart">{% for year in years %}<div class="group-chart-row"><span>{{ year.name }}</span><div class="group-chart-track"><div class="group-chart-bar" style="width:{{ year.items.size | times: 100.0 | divided_by: papers.size }}%"></div></div><strong>{{ year.items.size }}</strong></div>{% endfor %}</div></div>
+  {% elsif active_view == 3 %}
+    <div class="output-project-list">{% for project in site.data.projects %}<article class="output-project-card"><span>{{ project.period }}</span><div><h3>{{ project.title[lang] }}</h3><p>{{ project.funder[lang] }} · {{ project.role[lang] }}</p></div></article>{% endfor %}</div><p class="project-source">{{ ui.source }}：<a href="https://hjgcx.cuit.edu.cn/info/1192/4554.htm" target="_blank" rel="noopener noreferrer">{% if lang == 'zh' %}张洋 · 学院教师主页{% else %}Yang Zhang’s faculty profile{% endif %}</a></p>
+  {% else %}{% include group/software.html %}{% endif %}
+  </div></section>
+{% endif %}
+</div>

@@ -1,0 +1,148 @@
+{
+  "layouts": [
+    {
+      "path": "/",
+      "width": 1440
+    },
+    {
+      "path": "/",
+      "width": 1283
+    },
+    {
+      "path": "/",
+      "width": 768
+    },
+    {
+      "path": "/",
+      "width": 390
+    },
+    {
+      "path": "/",
+      "width": 320
+    },
+    {
+      "path": "/research/",
+      "width": 1283
+    },
+    {
+      "path": "/research/",
+      "width": 320
+    },
+    {
+      "path": "/news/",
+      "width": 1283
+    },
+    {
+      "path": "/news/",
+      "width": 320
+    },
+    {
+      "path": "/team/",
+      "width": 1283
+    },
+    {
+      "path": "/team/",
+      "width": 320
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 1283
+    },
+    {
+      "path": "/team/zhang-yang/",
+      "width": 320
+    },
+    {
+      "path": "/join/",
+      "width": 1283
+    },
+    {
+      "path": "/join/",
+      "width": 320
+    },
+    {
+      "path": "/outputs/",
+      "width": 1283
+    },
+    {
+      "path": "/outputs/",
+      "width": 320
+    },
+    {
+      "path": "/en/",
+      "width": 1440
+    },
+    {
+      "path": "/en/",
+      "width": 1283
+    },
+    {
+      "path": "/en/",
+      "width": 768
+    },
+    {
+      "path": "/en/",
+      "width": 390
+    },
+    {
+      "path": "/en/",
+      "width": 320
+    },
+    {
+      "path": "/en/research/",
+      "width": 1283
+    },
+    {
+      "path": "/en/research/",
+      "width": 320
+    },
+    {
+      "path": "/en/news/",
+      "width": 1283
+    },
+    {
+      "path": "/en/news/",
+      "width": 320
+    },
+    {
+      "path": "/en/team/",
+      "width": 1283
+    },
+    {
+      "path": "/en/team/",
+      "width": 320
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 1283
+    },
+    {
+      "path": "/en/team/zhang-yang/",
+      "width": 320
+    },
+    {
+      "path": "/en/join/",
+      "width": 1283
+    },
+    {
+      "path": "/en/join/",
+      "width": 320
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 1283
+    },
+    {
+      "path": "/en/outputs/",
+      "width": 320
+    }
+  ],
+  "checks": [
+    "Bilingual hero and three active directions; section headings and original paper titles.",
+    "News first-author attribution from publication records and member names.",
+    "Chinese/English research keyboard navigation and all three carousel slides.",
+    "All 15 papers retained; search, pagination, detail links and three-topic exploration work.",
+    "Leader label removed from home, team, profile and join pages; narrow-screen menu works."
+  ],
+  "errors": []
+}

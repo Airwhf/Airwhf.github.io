@@ -1,0 +1,23 @@
+<section class="interior-content contact-page"><div class="section-inner">
+  <div class="contact-masthead">
+    <div class="contact-intro">{% if lang == 'zh' %}<p class="contact-kicker" lang="en">Contact us</p>{% endif %}<h1>{{ ui.join_cta }}</h1><p class="contact-lead">{% if lang == 'zh' %}从科学问题到业务需求，<br>欢迎与我们交流。{% else %}Connect with us about research<br>and environmental challenges.{% endif %}</p><p class="contact-affiliation">{{ university }}<br>{{ school }}</p></div>
+    <section class="contact-directory" aria-label="{{ ui.contact }}">
+    <div class="contact-people">{% for person in site.data.members %}<article class="contact-person">
+      {% include group/avatar.html person=person class='contact-portrait' %}
+      <div class="contact-person-copy"><div class="contact-person-title"><h2>{% if lang == 'zh' %}{{ person.name }}{% else %}{{ person.name_en }}{% endif %}</h2><span>{% if lang == 'zh' %}{{ person.role }}{% else %}{{ person.role_en }}{% endif %}</span></div>{% if lang == 'zh' %}<p class="contact-person-english" lang="en">{{ person.name_en }}</p>{% endif %}<a class="contact-email" href="mailto:{{ person.email }}">{{ person.email }}</a></div>
+    </article>{% endfor %}</div>
+    </section>
+  </div>
+
+  <section class="contact-services" aria-labelledby="services-title">
+    <div class="contact-section-heading"><h2 id="services-title">{% if lang == 'zh' %}科研合作与技术服务{% else %}Research and technical services{% endif %}</h2><p>{% if lang == 'zh' %}面向政府部门、企事业单位的业务需求，提供研究分析与技术支持。{% else %}Research and technical support for public agencies and organizations.{% endif %}</p></div>
+    {% assign focus_services = site.data.services | where: 'category', 'focus' %}
+    <div class="contact-focus-services">{% for service in focus_services %}<article class="contact-service contact-focus-service" data-area="{{ service.area }}">{% assign service_area = site.data.research | where: 'id', service.area | first %}<div class="contact-service-image"><img src="{{ service_area.card_image | relative_url }}" alt="{{ service_area.card_image_alt[lang] }}" width="1280" height="720" loading="lazy"></div><h3>{{ service.title[lang] }}</h3><p>{{ service.description[lang] }}</p></article>{% endfor %}</div>
+    {% assign support_services = site.data.services | where: 'category', 'support' %}
+    <div class="contact-support-services">{% for service in support_services %}<article class="contact-service contact-support-service"><h3>{{ service.title[lang] }}</h3><p>{{ service.description[lang] }}</p></article>{% endfor %}</div>
+  </section>
+
+  <section class="contact-enquiry" aria-labelledby="enquiry-title"><div><h2 id="enquiry-title">{% if lang == 'zh' %}聊聊你的需求{% else %}Tell us about your project{% endif %}</h2><p>{% if lang == 'zh' %}来信可说明关注的问题、研究区域与时段、现有数据、期望成果和时间安排。我们将据此讨论技术方案与合作方式。{% else %}Tell us your question, study area and period, available data, expected outputs, and timeline. We can then discuss a technical approach and collaboration arrangements.{% endif %}</p></div><a class="button-link" href="mailto:{{ g.email }}?subject={% if lang == 'zh' %}技术服务与合作咨询{% else %}Technical%20services%20enquiry{% endif %}">{% if lang == 'zh' %}邮件沟通需求{% else %}Email your enquiry{% endif %}</a></section>
+
+  <details class="contact-academic"><summary id="academic-title">{% if lang == 'zh' %}学生与学术交流{% else %}Students and academic exchange{% endif %}</summary><div><p>{% if lang == 'zh' %}欢迎介绍你的研究兴趣，并附简历、已有论文、项目或代码链接。招生专业、报考条件和时间安排以学院官方通知为准。{% else %}Introduce your research interests and include a CV or links to papers, projects, or code. Consult official college notices for programs, eligibility, and admission schedules.{% endif %}</p><a class="text-link" href="{{ g.school_url }}" target="_blank" rel="noopener noreferrer">{% if lang == 'zh' %}查看学院通知{% else %}Visit the college website{% endif %}</a></div></details>
+</div></section>

@@ -1,0 +1,5 @@
+---
+layout: null
+locale: en
+---
+{% include group/context.html %}{"all":{ {% for paper in papers %}{{ paper.slug | jsonify }}:{% capture card %}{% include group/paper-card.html paper=paper mode='all' %}{% endcapture %}{{ card | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}},"featured":{ {% for paper in featured_papers %}{{ paper.slug | jsonify }}:{% capture card %}{% include group/paper-card.html paper=paper %}{% endcapture %}{{ card | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}}}

@@ -1,0 +1,6 @@
+<footer class="site-footer"><div class="site-footer-inner">
+ <div class="site-footer-group"><strong>{{ group_name }}</strong><p>{{ university }}</p><p>{{ school }}</p><p>{% if lang == 'zh' %}中国 · 成都{% else %}Chengdu, China{% endif %}</p></div>
+ <div class="site-footer-group"><strong>{{ ui.contact }}</strong><a href="mailto:{{ g.pi_email }}">{% if lang == 'zh' %}张洋{% else %}Yang Zhang{% endif %} · {{ g.pi_email }}</a><a href="mailto:{{ g.email }}">{% if lang == 'zh' %}王浩帆{% else %}Haofan Wang{% endif %} · {{ g.email }}</a></div>
+ <div class="site-footer-group"><strong>{{ ui.links }}</strong><a href="{{ g.university_url }}" target="_blank" rel="noopener noreferrer">{{ university }}</a><a href="{{ g.school_url }}" target="_blank" rel="noopener noreferrer">{{ school }}</a></div>
+ <p class="site-footer-branding">{% if lang == 'zh' %}网页更新日期{% else %}Last updated{% endif %}：<time datetime="{{ g.updated_at }}">{{ g.updated_at }}</time></p>
+</div></footer>

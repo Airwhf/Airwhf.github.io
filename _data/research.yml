@@ -1,0 +1,173 @@
+---
+- id: remote-sensing
+  label:
+    zh: 气溶胶遥感
+    en: Aerosol remote sensing
+  slug: remote-sensing
+  name: Atmospheric remote sensing
+  name_zh: 大气气溶胶遥感反演
+  title:
+    zh: 大气气溶胶遥感反演
+    en: Atmospheric remote sensing
+  summary:
+    zh: 卫星与地面观测共同约束大气成分的时空变化。
+    en: Connecting satellite and ground observations to characterize atmospheric composition.
+  description:
+    zh: 结合多角度偏振遥感与地面观测，开展气溶胶光学参数反演和大气环境监测。
+    en: We combine multiangle polarized satellite observations with ground measurements
+      to retrieve aerosol optical properties and monitor the atmosphere.
+  topics:
+    zh:
+    - 气溶胶光学参数反演
+    - 卫星与地面观测验证
+    - 大气成分时空变化
+    en:
+    - Aerosol optical property retrieval
+    - Satellite and ground-based validation
+    - Atmospheric variability
+  image: "/assets/group/images/aerosol-retrieval.webp"
+  card_image: "/assets/group/images/aerosol-remote-sensing.webp"
+  card_image_alt:
+    zh: 卫星与地面仪器协同观测大气气溶胶的概念插图
+    en: Concept illustration of satellite and ground-based aerosol observations
+  homepage: true
+  home_order: 0
+- id: atmospheric-composition
+  label:
+    zh: 大气成分遥感
+    en: Atmospheric composition remote sensing
+  slug: atmospheric-composition
+  name: Atmospheric composition remote sensing
+  name_zh: 大气成分遥感
+  title:
+    zh: 大气成分遥感
+    en: Atmospheric composition remote sensing
+  homepage: false
+- id: air-quality
+  label:
+    zh: 大气污染与溯源
+    en: Air pollution and sources
+  slug: air-quality
+  name: Air pollution source attribution and processes
+  name_zh: 大气污染溯源与成因解析
+  title:
+    zh: 大气污染溯源与成因解析
+    en: Air pollution source attribution and processes
+  summary:
+    zh: 追踪污染来源，解析排放、气象与区域输送的共同作用。
+    en: Tracing pollution sources and separating the roles of emissions, meteorology,
+      and transport.
+  description:
+    zh: 围绕臭氧和颗粒物污染，结合观测与化学输送模拟开展污染溯源，量化不同排放源和区域输送的贡献，解析污染形成过程。
+    en: We combine observations and chemical transport modeling to trace ozone and
+      particulate pollution, quantify source and regional transport contributions,
+      and explain pollution formation.
+  topics:
+    zh:
+    - 臭氧与颗粒物污染溯源
+    - 排放源贡献与区域输送
+    - 气象条件与污染形成过程
+    en:
+    - Ozone and particulate source apportionment
+    - Emission-source contributions and transport
+    - Meteorology and pollution formation
+  image: "/assets/group/images/ozone-domain.webp"
+  card_image: "/assets/group/images/pollution-source-attribution.webp"
+  card_image_alt:
+    zh: 工业、交通和农业排放向城市输送的污染溯源概念插图
+    en: Concept illustration tracing industrial, traffic, and agricultural pollution toward a city
+  homepage: true
+  home_order: 1
+- id: ecosystem-climate
+  label:
+    zh: 生态–气候联系
+    en: Ecosystem–climate links
+  slug: ecosystem-climate
+  name: Ecosystem–climate–atmosphere interactions
+  name_zh: 生态–气候–大气环境相互作用
+  homepage: false
+  home_order: 2
+  title:
+    zh: 生态–气候–大气环境相互作用
+    en: Ecosystem–climate–atmosphere interactions
+  summary:
+    zh: 关注植被、气候条件与大气化学过程之间的相互联系。
+    en: Connecting vegetation, climate conditions, and atmospheric chemistry.
+  description:
+    zh: 研究植被与土地覆盖变化、生物源排放及生物质燃烧对大气环境的影响，关注臭氧与植被相互作用以及气溶胶的辐射效应。
+    en: We study the atmospheric effects of vegetation and land-cover change, biogenic
+      emissions, and biomass burning, including ozone–vegetation interactions and
+      aerosol radiative effects.
+  topics:
+    zh:
+    - 植被变化与生物源排放
+    - 臭氧与生态系统相互作用
+    - 生物质燃烧与气溶胶辐射效应
+    en:
+    - Vegetation change and biogenic emissions
+    - Ozone–ecosystem interactions
+    - Biomass burning and aerosol radiative effects
+  image: "/assets/group/images/aerosol-observations.webp"
+- id: land-atmosphere
+  label:
+    zh: 城市气象与环境
+    en: Urban meteorology
+  slug: land-atmosphere
+  name: Urban meteorology and environments
+  name_zh: 城市气象与城市环境
+  title:
+    zh: 城市气象与城市环境
+    en: Urban meteorology and environments
+  summary:
+    zh: 研究城市发展与下垫面变化对气象条件和空气质量的影响。
+    en: Studying how urban development and land cover affect meteorology and air quality.
+  description:
+    zh: 研究城市冠层、土地利用和建筑形态对局地气象与空气质量的影响，关注城市热环境、边界层结构与污染物扩散。
+    en: We examine how urban canopy, land use, and built form affect local meteorology
+      and air quality, including urban heat, boundary-layer structure, and pollutant
+      dispersion.
+  topics:
+    zh:
+    - 城市冠层与边界层
+    - 城市热环境与土地利用
+    - 城市通风与污染扩散
+    en:
+    - Urban canopy and boundary layer
+    - Urban heat and land use
+    - Urban ventilation and pollutant dispersion
+  image: "/assets/group/images/urban-land-cover.webp"
+  card_image: "/assets/group/images/urban-meteorology.webp"
+  card_image_alt:
+    zh: 城市建筑、绿地和水体影响热环境与通风的概念插图
+    en: Concept illustration of urban heat and ventilation across buildings, parks, and water
+  homepage: true
+  home_order: 3
+- id: modeling
+  label:
+    zh: 排放清单与模拟
+    en: Emissions and modeling
+  slug: modeling
+  name: Modeling and emission inventories
+  name_zh: 数值模拟与排放清单
+  title:
+    zh: 数值模拟与排放清单
+    en: Modeling and emission inventories
+  summary:
+    zh: 连接原始排放数据、精细化处理与区域空气质量模拟。
+    en: Connecting emission data, spatial allocation, and regional air quality models.
+  description:
+    zh: 围绕 WRF-CMAQ 等区域模式，开展排放清单的空间、时间和化学物种分配，开发与应用 MEIAT-CMAQ 等研究工具。
+    en: We develop and apply emission-processing tools for regional models such as
+      WRF-CMAQ, including spatial, temporal, and chemical-species allocation in MEIAT-CMAQ.
+  topics:
+    zh:
+    - 排放清单精细化
+    - WRF-CMAQ 模式应用
+    - MEIAT-CMAQ 工具
+    en:
+    - Emission allocation
+    - WRF-CMAQ applications
+    - MEIAT-CMAQ tools
+  image: "/assets/group/images/meiat-workflow.webp"
+  homepage: false
+  home_order: 4

@@ -1,0 +1,23 @@
+{% assign item = include.item %}
+{% assign news_paper = nil %}
+{% if item.paper_id and item.paper_id != empty %}{% assign news_paper = site.publications | where: 'slug', item.paper_id | first %}{% endif %}
+{% assign news_title = news_paper.title | default: item.title %}
+{% assign news_journal = news_paper.pub | default: item.journal %}
+{% assign news_href = news_paper.links.DOI | default: news_paper.links.Unsplash | default: item.href %}
+{% assign news_online_date = news_paper.online_date | default: item.date %}
+{% assign first_author = news_paper.authors | first | remove: '#' %}
+{% assign article_language = news_paper.language | default: item.article_language | default: 'en' %}
+{% assign first_author_display = first_author %}
+{% if article_language == 'zh' %}
+  {% assign known_author = site.data.members | where: 'name_en', first_author | first %}
+  {% assign first_author_display = known_author.name | default: first_author %}
+{% endif %}
+<article class="news-card news-timeline-row">
+  <time class="news-date" datetime="{{ news_online_date }}">{{ news_online_date }}</time>
+  <div class="news-content">
+    <p class="news-event">{% if item.journal %}{% if first_author != empty %}{% if lang == 'zh' %}恭喜 <strong lang="{{ article_language }}">{{ first_author_display | escape }}</strong> 在 <span lang="{{ article_language }}">{{ news_journal | strip_html | escape }}</span> 发表文章{% else %}Congratulations to <strong lang="{{ article_language }}">{{ first_author_display | escape }}</strong> on publishing in {{ news_journal | strip_html | escape }}{% endif %}{% else %}{% if lang == 'zh' %}论文发表于{% else %}Published in{% endif %} <span lang="{{ article_language }}">{{ news_journal | strip_html | escape }}</span>{% endif %}{% else %}{% if lang == 'zh' %}{{ item.category | escape }}{% else %}{{ item.category_en | default: item.category | escape }}{% endif %}{% endif %}</p>
+    <h3>{% if news_href and news_href != empty %}<a class="news-card-title-link" href="{{ news_href | escape }}" target="_blank" rel="noopener noreferrer"{% if item.journal %} lang="{{ article_language }}"{% endif %}>{{ news_title | strip_html | escape }}</a>{% else %}{{ news_title | strip_html | escape }}{% endif %}</h3>
+    {% if item.body and news_paper == nil %}<p class="news-update-body">{{ item.body | escape | newline_to_br }}</p>{% endif %}
+    {% if news_paper %}<div class="news-publication-labels">{% include group/paper-labels.html paper=news_paper %}</div>{% endif %}
+  </div>
+</article>

@@ -1,0 +1,203 @@
+---
+2021-pub-example-3:
+  team_paper: true
+  title_zh: 不同城市冠层模式对成都空气质量模拟的影响
+  summary:
+    zh: 比较不同城市冠层模式在成都气象与空气质量模拟中的表现，评估城市过程表征对模拟结果的影响。
+    en: A comparison of urban canopy schemes assesses the role of urban-process representation
+      in meteorological and air quality simulations for Chengdu.
+  areas:
+  - land-atmosphere
+  team_paper_mode: manual
+2022-pub-urbanization-FEE:
+  team_paper: true
+  title_zh: 城市化对成都气象与空气质量的影响
+  summary:
+    zh: 结合区域气象与空气质量模拟，分析成都城市扩张对气温、通风条件及臭氧和颗粒物的影响。
+    en: Regional simulations examine how urban expansion in Chengdu affects temperature,
+      ventilation, ozone, and particulate matter.
+  areas:
+  - land-atmosphere
+  team_paper_mode: manual
+2023-pub-guowen-acp:
+  team_paper: false
+  areas:
+  - air-quality
+  team_paper_mode: manual
+2023-pub-lnx-jes:
+  team_paper: false
+  areas:
+  - air-quality
+  team_paper_mode: manual
+2023-pub-lyq-fee:
+  team_paper: false
+  areas:
+  - ecosystem-climate
+  team_paper_mode: manual
+2023-pub-qjx-ar:
+  team_paper: false
+  areas:
+  - land-atmosphere
+  team_paper_mode: manual
+2023-pub-sa-ste:
+  team_paper: false
+  areas:
+  - modeling
+  team_paper_mode: manual
+2023-pub-wk-gmd:
+  team_paper: false
+  areas:
+  - modeling
+  team_paper_mode: manual
+2023-pub-yuqi-ste:
+  team_paper: false
+  areas:
+  - air-quality
+  team_paper_mode: manual
+2024-pub-MEIAT-CMAQ:
+  team_paper: true
+  title_zh: MEIAT-CMAQ：模块化排放清单分配工具
+  summary:
+    zh: 开发模块化排放清单分配工具，将原始清单转换为 CMAQ 所需的网格化排放输入，并支持空间、时间、物种和垂直分配。
+    en: A modular tool that converts emission inventories into CMAQ-ready inputs through
+      spatial, temporal, chemical-species, and vertical allocation.
+  areas:
+  - modeling
+  team_paper_mode: manual
+2024-pub-Xian-ste:
+  team_paper: true
+  areas:
+  - air-quality
+  team_paper_mode: manual
+2024-pub-jin-acp:
+  team_paper: false
+  area: ecosystem-climate
+2024-pub-lst-acp:
+  team_paper: false
+  area: modeling
+2024-pub-xian-uc:
+  team_paper: true
+  areas:
+  - air-quality
+  team_paper_mode: manual
+2021-zhang-aerosol-fmf:
+  team_paper: true
+  title_zh: 多角度偏振卫星观测反演气溶胶细模态比例
+  summary:
+    zh: 利用多角度偏振卫星观测反演气溶胶细模态比例，并与地基观测和其他卫星产品进行验证比较。
+    en: Multiangle polarized observations support retrieval of aerosol fine-mode fraction,
+      validated against ground observations and compared with other satellite products.
+  areas:
+  - remote-sensing
+  team_paper_mode: manual
+2025-using-geostationary-satellite-derived-sub-daily-fire-radiative-p-5aca59:
+  area: air-quality
+  team_paper: false
+  team_paper_mode: auto
+2026-quantifying-lightning-generated-no-contributions-and-vertical-di-0fa69f:
+  area: air-quality
+  team_paper: false
+  team_paper_mode: auto
+2025-underappreciated-contributions-of-biogenic-volatile-organic-comp-bfdfbf:
+  team_paper: true
+  team_paper_mode: auto
+  areas:
+  - air-quality
+  - land-atmosphere
+2025-lifetime-exposure-to-health-related-air-pollutants-in-the-united-32ab91:
+  area: land-atmosphere
+  team_paper: false
+  team_paper_mode: auto
+2022-analysis-of-vertical-distribution-changes-and-influencing-factor-0b338a:
+  areas:
+  - atmospheric-composition
+  - air-quality
+  team_paper: false
+  team_paper_mode: auto
+2022-dpc-dbd78b:
+  areas:
+  - remote-sensing
+  team_paper: true
+  team_paper_mode: auto
+2021-paper-9bcc16:
+  areas:
+  - land-atmosphere
+  team_paper: true
+  team_paper_mode: auto
+2018-retrieval-of-the-fine-mode-aerosol-optical-depth-over-east-china-355fe2:
+  areas:
+  - remote-sensing
+  team_paper: true
+  team_paper_mode: auto
+2017-retrieval-of-aerosol-optical-depth-using-the-empirical-orthogona-346a41:
+  areas:
+  - remote-sensing
+  team_paper: true
+  team_paper_mode: auto
+2016-retrieval-of-aerosol-fine-mode-fraction-from-intensity-and-polar-0c28e0:
+  areas:
+  - remote-sensing
+  team_paper: true
+  team_paper_mode: auto
+2022-2003-2018-1aae9d:
+  areas:
+  - remote-sensing
+  team_paper: false
+  team_paper_mode: auto
+2020-an-improved-algorithm-for-retrieving-high-resolution-fine-mode-a-c769a4:
+  areas:
+  - remote-sensing
+  team_paper: false
+  team_paper_mode: auto
+2020-validation-of-polder-grasp-aerosol-optical-retrieval-over-china-1146b2:
+  areas:
+  - remote-sensing
+  team_paper: false
+  team_paper_mode: auto
+2019-paper-5e49ec:
+  areas:
+  - remote-sensing
+  team_paper: false
+  team_paper_mode: auto
+2020-validation-and-accuracy-analysis-of-the-collection-6-1-modis-aer-1da5ae:
+  areas:
+  - remote-sensing
+  team_paper: false
+  team_paper_mode: auto
+2019-a-dark-target-method-for-himawari-8-ahi-aerosol-retrieval-applic-b83b15:
+  areas:
+  - remote-sensing
+  team_paper: false
+  team_paper_mode: auto
+2019-paper-7b30e1:
+  areas:
+  - remote-sensing
+  team_paper: true
+  team_paper_mode: manual
+2019-sub-mode-aerosol-volume-size-distribution-and-complex-refractive-754221:
+  areas:
+  - remote-sensing
+  team_paper: false
+  team_paper_mode: auto
+2017-merging-modis-and-ground-based-fine-mode-fraction-of-aerosols-ba-82d520:
+  areas:
+  - remote-sensing
+  team_paper: false
+  team_paper_mode: auto
+2017-paper-deb8de:
+  areas:
+  - remote-sensing
+  - air-quality
+  team_paper: true
+  team_paper_mode: manual
+2016-characteristics-of-the-transport-of-a-typical-pollution-event-in-fb3f99:
+  areas:
+  - remote-sensing
+  - air-quality
+  team_paper: false
+  team_paper_mode: auto
+2016-paper-28fb3d:
+  areas:
+  - remote-sensing
+  team_paper: false
+  team_paper_mode: auto

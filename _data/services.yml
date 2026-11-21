@@ -1,0 +1,46 @@
+---
+- id: remote-sensing
+  category: focus
+  area: remote-sensing
+  title:
+    zh: 遥感监测与数据分析
+    en: Remote sensing and data analysis
+  description:
+    zh: 处理与分析卫星和地面观测数据，识别气溶胶及大气污染的空间分布、变化趋势与异常特征。
+    en: Process satellite and ground observations to characterize aerosol and air-pollution patterns, trends, and anomalies.
+- id: source-attribution
+  category: focus
+  area: air-quality
+  title:
+    zh: 污染溯源与过程诊断
+    en: Pollution source attribution
+  description:
+    zh: 针对臭氧和颗粒物污染过程，分析排放源、区域输送和气象条件的贡献，为污染治理提供技术参考。
+    en: Analyze the roles of emission sources, regional transport, and meteorology in ozone and particulate pollution episodes to inform control strategies.
+- id: air-quality-modeling
+  category: support
+  area: modeling
+  title:
+    zh: 空气质量模拟与情景评估
+    en: Air quality modeling and scenarios
+  description:
+    zh: 基于 WRF-CMAQ 等区域模式开展气象与空气质量模拟，对比不同排放和管控情景下的环境响应。
+    en: Use regional models such as WRF-CMAQ to simulate meteorology and air quality and compare responses to emission and control scenarios.
+- id: emission-processing
+  category: support
+  area: modeling
+  title:
+    zh: 排放清单处理与工具开发
+    en: Emission processing and tools
+  description:
+    zh: 开展排放数据质量检查、空间与时间分配、化学物种转换和垂直分配，提供模式输入处理及自动化工具开发支持。
+    en: Support emission-data quality checks, spatial and temporal allocation, species mapping, vertical allocation, and automated model-input workflows.
+- id: urban-environment
+  category: focus
+  area: land-atmosphere
+  title:
+    zh: 城市气象与环境分析
+    en: Urban meteorology and environments
+  description:
+    zh: 评估城市热环境、通风与污染扩散特征，分析土地利用和城市冠层变化对局地气象与空气质量的影响。
+    en: Assess urban heat, ventilation, and pollutant dispersion, including the effects of land use and urban canopy changes on local meteorology and air quality.

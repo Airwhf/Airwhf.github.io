@@ -1,0 +1,370 @@
+{
+  "pages": [
+    {
+      "path": "/team/lux-member-cheng-he/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-fengyi-zhang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-ganquan-zeng/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-han-xiao/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-haolin-wang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-houzhi-ding/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-ji-fang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-jiayin-su/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-jingcheng-lai/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-jingyu-li/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-ke-yin/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-meng-qu/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-nanxi-liu/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-ruize-sun/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-shuai-li/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-siyi-liu/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-tianze-li/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-wanshan-tan/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-xiang-weng/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-xiao-deng/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-xiao-yang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-xiaodong-huang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-xinyu-yin/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-xiyao-bai/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-yangyang-cao/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-yiwen-wang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-yunbo-lu/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-yuxi-liu/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/team/lux-member-zifeng-rao/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-cheng-he/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-fengyi-zhang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-ganquan-zeng/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-han-xiao/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-haolin-wang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-houzhi-ding/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-ji-fang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-jiayin-su/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-jingcheng-lai/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-jingyu-li/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-ke-yin/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-meng-qu/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-nanxi-liu/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-ruize-sun/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-shuai-li/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-siyi-liu/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-tianze-li/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-wanshan-tan/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-xiang-weng/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-xiao-deng/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-xiao-yang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-xiaodong-huang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-xinyu-yin/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-xiyao-bai/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-yangyang-cao/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-yiwen-wang/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-yunbo-lu/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-yuxi-liu/",
+      "status": 200,
+      "width": 1440
+    },
+    {
+      "path": "/en/team/lux-member-zifeng-rao/",
+      "status": 200,
+      "width": 1440
+    }
+  ],
+  "interactions": [
+    "mobile menu and Escape",
+    "language switch",
+    "research hover expand and collapse",
+    "highlight carousel arrows and dots",
+    "news carousel",
+    "research direction tabs",
+    "alumni and lab-life tabs",
+    "134-paper pagination",
+    "paper keyword and empty result",
+    "year filter and original detailed paper cards",
+    "paper statistics, grants and books",
+    "knowledge exploration and area filter",
+    "news featured and year filters",
+    "29 bilingual local member profiles"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "responsive_page_checks": {
+    "count": 42,
+    "widths": [
+      1440,
+      768,
+      390
+    ],
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "routes": [
+      "home",
+      "research",
+      "outputs",
+      "team",
+      "news",
+      "join",
+      "resources"
+    ],
+    "broken_images": 0,
+    "horizontal_overflow": 0
+  },
+  "visual_comparison": {
+    "1440": {
+      "dimensions": [
+        1440,
+        8038
+      ],
+      "different_pixel_ratio_over_8": 2.920157031876365e-05,
+      "mean_channel_difference": [
+        0.0030753227723867185,
+        0.0035818577036852727,
+        0.003598099997235354
+      ],
+      "equal_section_metrics": true
+    },
+    "390": {
+      "dimensions": [
+        390,
+        11011
+      ],
+      "different_pixel_ratio_over_8": 3.888885007766127e-05,
+      "mean_channel_difference": [
+        0.0010462730742451022,
+        0.000999466733732468,
+        0.001080271709642339
+      ],
+      "equal_section_metrics": true
+    }
+  },
+  "local_path_checks": {
+    "root": 3305,
+    "baseurl_group": 3305,
+    "missing": 0
+  },
+  "reference": "https://acem-sysu.com/",
+  "captured": "2026-11-20"
+}

@@ -1,0 +1,10 @@
+{% assign paper = include.paper %}{% assign paper_url = paper.links.DOI | default: paper.links.Unsplash %}
+<article class="{% if include.mode == 'all' %}publication-row paper-item-bibliography{% else %}paper-feature-card paper-item-featured{% endif %} paper-card paper-card-no-image">
+  <div class="paper-meta-block"><span>{{ paper.pub_date }}</span><span>{{ paper.pub }}</span></div>
+  {% include group/paper-labels.html paper=paper %}
+  <div class="paper-card-content">
+    <h3><a class="paper-card-title-link" href="{{ paper_url }}" target="_blank" rel="noopener noreferrer">{{ paper.title | strip_html | escape }}</a></h3>
+    <p class="meta">{{ paper.authors | join: ', ' | replace: '#', '*' | escape }}</p>
+    {% include group/paper-links.html paper=paper %}
+  </div>
+</article>

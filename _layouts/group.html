@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="{{ page.locale | default: 'zh' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · {% if page.locale == 'en' %}{{ site.data.group.english_name }}{% else %}{{ site.data.group.name }}{% endif %}</title>
+  <meta name="description" content="{{ site.data.group.intro[page.locale] | escape }}">
+  {% unless jekyll.environment == 'production' %}<meta name="robots" content="noindex, nofollow">{% endunless %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/images/badges/CUIT_blue.png' | relative_url }}">
+  {% if page.kind == 'home' and page.locale == 'zh' %}<link rel="preload" href="{{ '/assets/group/fonts/ma-shan-zheng-slogan.ttf' | relative_url }}" as="font" type="font/ttf" crossorigin>{% endif %}
+  <link rel="stylesheet" href="{{ '/assets/group/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/group/interior.css' | relative_url }}">
+  <script src="{{ '/assets/group/site.js' | relative_url }}" defer></script>
+</head>
+<body data-reference-route="{{ page.reference_route | default: 'home' }}" data-areas="{{ site.data.research | where: 'homepage', true | sort: 'home_order' | map: 'id' | jsonify | escape }}" data-language="{{ page.locale | default: 'zh' }}" data-baseurl="{{ site.baseurl }}">
+  <a class="skip-link" href="#main-content">{% if page.locale == 'en' %}Skip to content{% else %}跳转到正文{% endif %}</a>
+  <div class="site-shell theme-academic-minimal layout-fullWidth lang-{{ page.locale | default: 'zh' }}">
+    {% include group/context.html %}
+    {% include group/header.html %}
+    <main id="main-content" tabindex="-1">{{ content }}</main>
+    {% include group/footer.html %}
+  </div>
+</body>
+</html>

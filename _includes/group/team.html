@@ -1,0 +1,2 @@
+{% include group/intro.html title=ui.team_title key='team_title' %}
+<section class="interior-content team-content"><div class="section-inner faculty-grid">{% for person in site.data.members %}{% include group/person.html person=person %}{% endfor %}</div></section>
