@@ -201,3 +201,9 @@
   - remote-sensing
   team_paper: false
   team_paper_mode: auto
+2026-coordinated-nitrogen-oxides-and-volatile-organic-compounds-emiss-49a20b:
+  areas:
+  - air-quality
+  - ecosystem-climate
+  team_paper: true
+  team_paper_mode: auto

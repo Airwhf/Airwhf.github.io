@@ -1,4 +1,17 @@
 ---
+- id: 2026-coordinated-nitrogen-oxides-and-volatile-organic-compounds-emiss-49a20b-publication
+  paper_id: 2026-coordinated-nitrogen-oxides-and-volatile-organic-compounds-emiss-49a20b
+  date: '2026-12-01'
+  featured: true
+  category: 论文发表
+  category_en: Publication
+  date_basis: Online publication
+  title: Coordinated Nitrogen Oxides and Volatile Organic Compounds Emission-Controls
+    Mitigate Ozone-Induced Staple Crop Losses in China
+  journal: Environmental Pollution
+  href: https://doi.org/10.1016/j.envpol.2026.129657
+  article_language: en
+  published: true
 - id: 2025-underappreciated-contributions-of-biogenic-volatile-organic-comp-bfdfbf-publication
   paper_id: 2025-underappreciated-contributions-of-biogenic-volatile-organic-comp-bfdfbf
   date: '2025-05-26'
