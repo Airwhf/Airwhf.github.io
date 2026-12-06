@@ -173,7 +173,7 @@
   areas:
   - remote-sensing
   team_paper: true
-  team_paper_mode: manual
+  team_paper_mode: auto
 2019-sub-mode-aerosol-volume-size-distribution-and-complex-refractive-754221:
   areas:
   - remote-sensing
@@ -189,7 +189,7 @@
   - remote-sensing
   - air-quality
   team_paper: true
-  team_paper_mode: manual
+  team_paper_mode: auto
 2016-characteristics-of-the-transport-of-a-typical-pollution-event-in-fb3f99:
   areas:
   - remote-sensing

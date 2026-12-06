@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 module PaperManager
   module AuthorRules
-    MEMBERS = %w[haofanwang wanghaofan 王浩帆 yangzhang zhangyang 张洋].freeze
+    MEMBERS = %w[zhihongliu liuzhihong 刘志红 haofanwang wanghaofan 王浩帆 yangzhang zhangyang 张洋].freeze
     def self.key(name)
       name.to_s.unicode_normalize(:nfkc).downcase.gsub(/[^\p{L}\p{N}]/, '')
     end

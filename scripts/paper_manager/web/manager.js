@@ -5,7 +5,8 @@
   let doiController = null, doiGeneration = 0, doiLoading = false, doiResult = null;
   const manualFields = new Set();
   let pdfController = null, pdfGeneration = 0, pdfLoading = false;
-  let teamMode = 'auto', teamNames = new Set(['haofanwang','wanghaofan','王浩帆','yangzhang','zhangyang','张洋']);
+  // The bootstrap response supplies the same member aliases used by the server.
+  let teamMode = 'auto', teamNames = new Set();
   let correspondingManual = {}, autoCorresponding = new Set();
   let onlineSource = '', onlineEvidence = '', pendingOnline = null, newsRequested = true;
   const authorKey = name => name.normalize('NFKC').toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, '');

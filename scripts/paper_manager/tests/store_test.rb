@@ -134,6 +134,23 @@ Dir.mktmpdir('arscm-paper-store-') do |root|
     assert(edited[:corresponding_manual]['yangzhang']==false)
     assert(store.load_yaml('_data/news.yml', []).find { |n| n['paper_id']==paper[:id] }['date']=='2026-10-02')
   end
+  check('Liu correspondence drives team/news eligibility while manual decisions persist') do
+    assert(store.bootstrap[:team_names].include?('zhihongliu'))
+    payload = valid.merge('title'=>'Liu correspondence', 'url'=>'10.12345/liu', 'team_paper'=>false, 'team_paper_mode'=>'auto', 'publish_news'=>true, 'authors'=>[{'name'=>'Another Author','corresponding'=>false},{'name'=>'Zhihong Liu','corresponding'=>true}])
+    paper = store.save(payload)[:paper]
+    assert(paper[:team_paper] && paper[:has_news] && paper[:team_paper_mode]=='auto')
+    news = store.load_yaml('_data/news.yml', []).find { |n| n['paper_id']==paper[:id] }
+    assert(news['date']==payload['online_date'])
+    edit = ->(current, changes) { store.save(JSON.parse(JSON.generate(current)).merge('publish_news'=>true).merge(changes))[:paper] }
+    paper = edit.call(paper, {'team_paper_mode'=>'manual', 'team_paper'=>false})
+    assert(!store.get(paper[:id])[:team_paper] && paper[:team_paper_mode]=='manual')
+    paper = edit.call(paper, {'team_paper_mode'=>'auto'})
+    assert(paper[:team_paper])
+    paper = edit.call(paper, {'corresponding_manual'=>{'zhihongliu'=>false}})
+    assert(!paper[:team_paper] && !paper[:authors].last[:corresponding])
+    paper = edit.call(paper, {'team_paper_mode'=>'manual', 'team_paper'=>true})
+    assert(store.get(paper[:id])[:team_paper] && paper[:team_paper_mode]=='manual')
+  end
   check('symlink destinations rejected') do
     File.symlink('/tmp', File.join(root, 'outside'))
     rejects { store.path('outside/file.md') }

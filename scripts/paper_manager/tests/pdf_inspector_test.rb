@@ -16,6 +16,12 @@ checks << 'Ambiguous initials do not identify either Wang'
 r = parser.analyze("王浩帆，张洋\n通讯作者：张洋\n网络首发日期：2024年6月25日", ['王浩帆','张洋'])
 assert(r[:corresponding].map { |a| a[:name] }==['张洋'] && r[:online_date]=='2024-06-25')
 checks << 'Chinese correspondence and online date supported'
+r = parser.analyze("Another Author, Zhihong Liu*\n* Corresponding author: Zhihong Liu\nAvailable online 25 June 2024", ['Another Author', 'Zhihong Liu'])
+assert(r[:corresponding].map { |a| a[:name] }==['Zhihong Liu'])
+assert(PaperManager::AuthorRules.team?([{'name'=>'Another Author','corresponding'=>false},{'name'=>r[:corresponding].first[:name],'corresponding'=>true}]))
+r = parser.analyze("孙伟，刘志红\n通讯作者：刘志红", ['孙伟', '刘志红'])
+assert(r[:corresponding].map { |a| a[:name] }==['刘志红'])
+checks << 'Chinese and English Liu correspondence evidence feeds the expanded team rule'
 r = parser.analyze('Available online 20 May 2024' + "\n" + 'First online 22 May 2024', [])
 assert(r[:online_date].empty? && r[:online_candidates].size==2)
 assert(parser.analyze('',[])[:corresponding].empty?)
