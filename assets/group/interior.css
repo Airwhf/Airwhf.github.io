@@ -138,7 +138,7 @@
 .contact-lead { margin-top: 18px; font-size: 16px; color: var(--muted-text); line-height: 1.8; }
 .contact-affiliation { margin-top: 20px; font-size: 12px; color: var(--muted-text); line-height: 1.9; }
 .contact-directory { align-self: center; }
-.contact-people { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 32px; }
+.contact-people { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
 .contact-person { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; padding-left: 28px; border-left: 1px solid var(--border); }
 .contact-portrait { width: 76px; height: 101px; border-radius: 3px; }
 .contact-person-copy { min-width: 0; margin-top: 14px; }
@@ -192,7 +192,7 @@
 
 @media (max-width: 1100px) {
   .contact-masthead { grid-template-columns: 1fr 1.6fr; gap: 24px; }
-  .contact-people { gap: 20px; }
+  .contact-people { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
   .contact-person { padding-left: 20px; }
   .contact-section-heading { display: block; }
   .contact-section-heading>p { margin-top: 8px; max-width: none; }

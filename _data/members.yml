@@ -1,4 +1,28 @@
 ---
+- id: liu-zhihong
+  name: 刘志红
+  name_en: Zhihong Liu
+  role: 教授
+  role_en: Professor
+  title: 教授
+  title_en: Professor
+  email: wxzlzh@cuit.edu.cn
+  homepage: https://hjgcx.cuit.edu.cn/info/1201/6511.htm
+  bio:
+    zh: 成都信息工程大学资源环境学院教授、硕士生导师，研究方向包括大气遥感、大气环境数值模拟、环境气象以及3S集成与气象应用。
+    en: Professor and master's supervisor at CUIT. Her research focuses on atmospheric remote sensing, atmospheric environmental modeling, environmental meteorology, and integrated geospatial technologies for meteorological applications.
+  interests:
+    zh:
+    - 大气遥感
+    - 大气环境数值模拟
+    - 环境气象
+    - 3S集成与气象应用
+    en:
+    - Atmospheric remote sensing
+    - Atmospheric environmental modeling
+    - Environmental meteorology
+    - Integrated geospatial technologies for meteorological applications
+  source: https://hjgcx.cuit.edu.cn/info/1201/6511.htm
 - id: zhang-yang
   name: 张洋
   name_en: Yang Zhang
